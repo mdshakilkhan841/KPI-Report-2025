@@ -1,0 +1,1222 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>2025 KPI Evidence & Achievement Report</title>
+        <style>
+            :root {
+                --bg: #f4f6fb;
+                --card: #ffffff;
+                --ink: #172033;
+                --muted: #667085;
+                --line: #e6e9f2;
+                --brand: #2f3698;
+                --brand2: #4a55c7;
+                --ok: #0f8a5f;
+                --warn: #b7791f;
+                --soft: #eef0ff;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                font-family:
+                    Inter,
+                    ui-sans-serif,
+                    system-ui,
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    "Segoe UI",
+                    sans-serif;
+                background: var(--bg);
+                color: var(--ink);
+            }
+            .header {
+                background: linear-gradient(135deg, #20266f, #3b43b5);
+                color: white;
+                padding: 28px 34px 24px;
+                box-shadow: 0 8px 24px rgba(34, 42, 120, 0.18);
+            }
+            .header h1 {
+                margin: 0 0 6px;
+                font-size: 28px;
+            }
+            .header p {
+                margin: 0;
+                opacity: 0.88;
+            }
+            .wrap {
+                max-width: 1450px;
+                margin: 24px auto;
+                padding: 0 22px 60px;
+            }
+            .summary {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 14px;
+                margin-bottom: 18px;
+            }
+            .metric {
+                background: var(--card);
+                border: 1px solid var(--line);
+                border-radius: 14px;
+                padding: 18px;
+                box-shadow: 0 5px 18px rgba(20, 30, 70, 0.05);
+            }
+            .metric .label {
+                font-size: 12px;
+                color: var(--muted);
+                text-transform: uppercase;
+                letter-spacing: 0.06em;
+            }
+            .metric .value {
+                font-size: 24px;
+                font-weight: 800;
+                margin-top: 6px;
+            }
+            .metric small {
+                color: var(--muted);
+            }
+            .note {
+                background: #fff9eb;
+                border: 1px solid #f4d9a5;
+                border-radius: 12px;
+                padding: 14px 16px;
+                margin: 16px 0;
+                color: #6c4c13;
+            }
+            .tabs {
+                display: flex;
+                gap: 8px;
+                overflow: auto;
+                padding: 8px;
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 14px;
+                position: sticky;
+                top: 8px;
+                z-index: 5;
+                box-shadow: 0 4px 14px rgba(20, 30, 70, 0.05);
+            }
+            .tab {
+                border: 0;
+                background: transparent;
+                padding: 10px 14px;
+                border-radius: 10px;
+                cursor: pointer;
+                font-weight: 700;
+                color: #475467;
+                white-space: nowrap;
+            }
+            .tab.active {
+                background: var(--brand);
+                color: white;
+            }
+            .panel {
+                display: none;
+                margin-top: 16px;
+            }
+            .panel.active {
+                display: block;
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 16px;
+            }
+            .card {
+                background: var(--card);
+                border: 1px solid var(--line);
+                border-radius: 14px;
+                padding: 20px;
+                box-shadow: 0 5px 18px rgba(20, 30, 70, 0.04);
+            }
+            .card h2,
+            .card h3 {
+                margin-top: 0;
+            }
+            .kpi-head {
+                display: flex;
+                justify-content: space-between;
+                gap: 12px;
+                align-items: flex-start;
+            }
+            .badge {
+                display: inline-block;
+                background: var(--soft);
+                color: var(--brand);
+                font-weight: 800;
+                padding: 7px 10px;
+                border-radius: 999px;
+                font-size: 12px;
+            }
+            .scorebox {
+                min-width: 180px;
+                text-align: right;
+            }
+            .score {
+                font-size: 30px;
+                font-weight: 900;
+                color: var(--ok);
+            }
+            .score-sub {
+                font-size: 12px;
+                color: var(--muted);
+            }
+            .target {
+                padding: 13px 14px;
+                background: #f8f9ff;
+                border-left: 4px solid var(--brand2);
+                border-radius: 8px;
+                color: #384152;
+            }
+            ul {
+                padding-left: 20px;
+            }
+            li {
+                margin: 7px 0;
+                line-height: 1.42;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 14px;
+            }
+            th,
+            td {
+                padding: 10px 9px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                vertical-align: top;
+            }
+            th {
+                background: #f8f9fc;
+                color: #475467;
+                font-size: 12px;
+                text-transform: uppercase;
+            }
+            a {
+                color: var(--brand);
+                text-decoration: none;
+            }
+            a:hover {
+                text-decoration: underline;
+            }
+            .comment {
+                background: #f7f9fc;
+                border: 1px dashed #cfd5e3;
+                border-radius: 10px;
+                padding: 14px;
+                line-height: 1.55;
+            }
+            .inputline {
+                display: flex;
+                gap: 8px;
+                flex-wrap: wrap;
+                margin: 10px 0;
+            }
+            .pill {
+                background: #f2f4f7;
+                border: 1px solid #e4e7ec;
+                border-radius: 999px;
+                padding: 7px 10px;
+                font-size: 12px;
+            }
+            .todo {
+                background: #fff7ed;
+                border: 1px solid #fed7aa;
+                border-radius: 10px;
+                padding: 12px 14px;
+            }
+            .good {
+                background: #effaf5;
+                border: 1px solid #bde8d4;
+                border-radius: 10px;
+                padding: 12px 14px;
+            }
+            .footer {
+                margin-top: 20px;
+                color: var(--muted);
+                font-size: 12px;
+                text-align: center;
+            }
+            @media (max-width: 900px) {
+                .summary {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                .grid {
+                    grid-template-columns: 1fr;
+                }
+                .scorebox {
+                    text-align: left;
+                }
+                .kpi-head {
+                    flex-direction: column;
+                }
+            }
+            @media (max-width: 560px) {
+                .summary {
+                    grid-template-columns: 1fr;
+                }
+                .header {
+                    padding: 22px;
+                }
+                .wrap {
+                    padding: 0 12px 40px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header class="header">
+            <h1>2025 KPI Evidence & Achievement Report</h1>
+            <p>
+                Mobile Application Development — Daffodil Group | Evidence
+                mapped to each individual KRA/KPI across all assigned mobile
+                projects
+            </p>
+        </header>
+
+        <main class="wrap">
+            <section class="summary">
+                <div class="metric">
+                    <div class="label">KPI Areas</div>
+                    <div class="value">7</div>
+                    <small>Capability + Commitment</small>
+                </div>
+                <div class="metric">
+                    <div class="label">Primary Projects</div>
+                    <div class="value">6</div>
+                    <small
+                        >Skill Jobs Mobile App, Skill Jobs Corporate Mobile App,
+                        IOU Mobile App, DCL Odoo, CPCN, HR Management</small
+                    >
+                </div>
+                <div class="metric">
+                    <div class="label">Evidence Type</div>
+                    <div class="value">Git</div>
+                    <small>Commits, releases, reusable assets, fixes</small>
+                </div>
+                <div class="metric">
+                    <div class="label">Overall Position</div>
+                    <div class="value">Strong</div>
+                    <small
+                        >Multiple KPIs show evidence above minimum target</small
+                    >
+                </div>
+            </section>
+
+            <section class="card" style="margin-bottom: 16px">
+                <h2>Project Covered in This KPI Report</h2>
+                <table>
+                    <tr>
+                        <th>#</th>
+                        <th>Project</th>
+                        <th>Role / KPI Relevance</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td><b>Skill Jobs Mobile App</b></td>
+                        <td>
+                            Core mobile feature development, Android/iOS
+                            releases, UI/UX improvements, notifications, deep
+                            linking, AI-related features, defect fixes and Play
+                            Store compliance work.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><b>Skill Jobs Corporate Mobile App</b></td>
+                        <td>
+                            Corporate recruitment workflows, applicant/candidate
+                            management, reusable components, API integration,
+                            optimized fetching, AI summary/mail features,
+                            offline/auth handling and reporting-related
+                            features.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><b>IOU Mobile App</b></td>
+                        <td>
+                            Ticket workflow, course-related screens,
+                            performance/refactoring work, video/player
+                            improvements, releases and iOS architecture/package
+                            updates.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><b>DCL Odoo Mobile Application</b></td>
+                        <td>
+                            <b
+                                >Special focus on push notification
+                                implementation and reliability</b
+                            >
+                            — FCM / Expo Notifications, background notification
+                            handling, token registration, notification-based
+                            navigation, session validation, multi-domain/session
+                            flow and Android/iOS builds.<br /><a
+                                href="https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application"
+                                target="_blank"
+                                >GitHub Repository</a
+                            >
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td><b>CPCN Mobile App</b></td>
+                        <td>
+                            Included as part of the 2025 mobile application
+                            portfolio. Detailed KPI evidence can be added once
+                            CPCN-specific commits/tasks are provided.<br /><a
+                                href="https://github.com/iou-diu/cpcn_app"
+                                target="_blank"
+                                >GitHub Repository</a
+                            >
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>
+                            <b>HR Management App</b>
+                            <span class="badge" style="margin-left: 6px"
+                                >Paused</span
+                            >
+                        </td>
+                        <td>
+                            Included as an assigned project, but currently
+                            paused. Any completed 2025 work can still be used as
+                            evidence where applicable.
+                        </td>
+                    </tr>
+                </table>
+            </section>
+
+            <div class="note">
+                <b>Important:</b> Achievement values below are recommended,
+                evidence-based values. Where a KPI depends on company
+                task-tracking, QA approval, SLA, or documentation records,
+                confirm those records before submitting the final percentage.
+            </div>
+
+            <nav class="tabs">
+                <button class="tab active" data-tab="kpi1">
+                    1. Efficiency
+                </button>
+                <button class="tab" data-tab="kpi2">2. Growth & Tools</button>
+                <button class="tab" data-tab="kpi3">3. Quality</button>
+                <button class="tab" data-tab="kpi4">
+                    4. Reusable Improvements
+                </button>
+                <button class="tab" data-tab="kpi5">5. Delivery</button>
+                <button class="tab" data-tab="kpi6">6. Documentation</button>
+                <button class="tab" data-tab="kpi7">7. Stakeholders</button>
+                <button class="tab" data-tab="info">Info Needed</button>
+            </nav>
+
+            <section id="kpi1" class="panel active">
+                <div class="grid">
+                    <div class="card">
+                        <div class="kpi-head">
+                            <div>
+                                <span class="badge">KRA 1 — CAPABILITY</span>
+                                <h2>Operational Efficiency</h2>
+                            </div>
+                            <div class="scorebox">
+                                <div class="score">1 / 1</div>
+                                <div class="score-sub">
+                                    Recommended Achievement: 100%
+                                </div>
+                            </div>
+                        </div>
+                        <div class="target">
+                            <b>Target:</b> Improve at least one recurring
+                            activity through automation, reuse, standardization,
+                            clearer handoffs or reduced rework, with measurable
+                            before/after benefit.
+                        </div>
+                        <h3>What I implemented</h3>
+                        <ul>
+                            <li>
+                                <b
+                                    >Fastlane-based CI/CD / deployment
+                                    automation</b
+                                >
+                                for Skill Jobs Mobile App, Skill Jobs Corporate
+                                Mobile App and IOU Mobile App, reducing
+                                repetitive manual build/release steps and
+                                creating a repeatable release workflow.
+                            </li>
+                            <li>
+                                Introduced reusable components and shared logic
+                                instead of repeating implementation across
+                                screens.
+                            </li>
+                            <li>
+                                Created a global applicant-fetching function and
+                                adopted SWR-based optimized fetching in Skill
+                                Jobs Corporate Mobile App.
+                            </li>
+                            <li>
+                                Standardized mobile layout handling across many
+                                Skill Jobs screens using shared SafeArea /
+                                status-bar patterns.
+                            </li>
+                            <li>
+                                Reduced duplicate code, duplicate type
+                                declarations and repeated screen-level logic
+                                through refactoring.
+                            </li>
+                        </ul>
+                        <h3>Recommended submission comment</h3>
+                        <div class="comment">
+                            Improved recurring mobile development and release
+                            activities through automation, reusable components
+                            and shared data-fetching patterns. I introduced
+                            Fastlane-based CI/CD/deployment automation for Skill
+                            Jobs Mobile App, Skill Jobs Corporate Mobile App and
+                            IOU Mobile App, and also standardized repeated
+                            implementation patterns such as shared
+                            applicant-fetching logic, reusable form/UI
+                            components and common mobile layout handling. These
+                            changes reduced manual release effort, duplicate
+                            code and rework, while improving consistency and
+                            maintainability across projects.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Evidence to attach</h3>
+                        <div class="inputline">
+                            <span class="pill"
+                                ><a
+                                    href="https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application"
+                                    target="_blank"
+                                    >DCL Odoo Repository</a
+                                ></span
+                            ><span class="pill"
+                                ><a
+                                    href="https://github.com/iou-diu/cpcn_app"
+                                    target="_blank"
+                                    >CPCN Repository</a
+                                ></span
+                            >
+                        </div>
+                        <table>
+                            <tr>
+                                <th>Project</th>
+                                <th>Evidence</th>
+                            </tr>
+                            <tr>
+                                <td>Skill Jobs Corporate Mobile App</td>
+                                <td>
+                                    6d05971 — global applicant fetch; 4e72a8b —
+                                    SWR optimized fetching; ed62c02 — reusable
+                                    form fields
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Skill Jobs Mobile App</td>
+                                <td>
+                                    SafeArea standardization across many
+                                    screens; repeated refactor/cleanup commits
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    Skill Jobs Mobile App / Skill Jobs Corporate
+                                    Mobile App / IOU Mobile App
+                                </td>
+                                <td>
+                                    <b
+                                        >Fastlane CI/CD configuration, lane
+                                        files, build/release logs</b
+                                    >
+                                    — add these URLs if available
+                                </td>
+                            </tr>
+                        </table>
+                        <div class="todo">
+                            <b>Need from you:</b> Give me one measurable
+                            Fastlane before/after result if possible, e.g.
+                            “manual build/release took ~30–45 min, automated
+                            lane reduced active effort to ~5–10 min” or number
+                            of manual steps reduced.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kpi2" class="panel">
+                <div class="grid">
+                    <div class="card">
+                        <div class="kpi-head">
+                            <div>
+                                <span class="badge">KRA 2 — CAPABILITY</span>
+                                <h2>Professional Growth & Tool Adoption</h2>
+                            </div>
+                            <div class="scorebox">
+                                <div class="score">2 / 2</div>
+                                <div class="score-sub">
+                                    Recommended Achievement: 100%
+                                </div>
+                            </div>
+                        </div>
+                        <div class="target">
+                            <b>Target:</b> Complete job-relevant learning and
+                            apply at least one approved tool, method or
+                            AI-assisted workflow with documented practical
+                            benefit.
+                        </div>
+                        <h3>Applied learning / tools</h3>
+                        <ul>
+                            <li>
+                                <b>Fastlane</b> for repeatable mobile CI/CD and
+                                release automation.
+                            </li>
+                            <li>
+                                <b>Expo Notifications + FCM</b> for push
+                                notification, background notification, token
+                                registration and notification-driven navigation,
+                                with major implementation work in the
+                                <b>DCL Odoo Mobile Application</b>.
+                            </li>
+                            <li>
+                                <b>SWR</b> for optimized client-side data
+                                fetching in the Skill Jobs Corporate Mobile App.
+                            </li>
+                            <li>
+                                <b>Android SDK 35</b> compatibility work and
+                                mobile build configuration updates.
+                            </li>
+                            <li>
+                                <b
+                                    >Apple New Architecture / iOS package
+                                    upgrades</b
+                                >
+                                for IOU Mobile App.
+                            </li>
+                            <li>
+                                <b>AI-assisted development workflow</b> for
+                                coding, debugging, refactoring, requirement
+                                analysis and faster implementation verification.
+                            </li>
+                            <li>
+                                AI-facing product features including Skill Jobs
+                                AI navigation/chat, AI Interview and
+                                AI-generated mail / AI summary integrations.
+                            </li>
+                        </ul>
+                        <h3>Recommended submission comment</h3>
+                        <div class="comment">
+                            Expanded my professional capability by learning and
+                            applying new mobile-development tools and workflows
+                            in production work. I adopted Fastlane for CI/CD and
+                            release automation, Expo Notifications/FCM for
+                            reliable notification handling, SWR for optimized
+                            data fetching, and updated Android/iOS platform
+                            practices including SDK 35 and Apple New
+                            Architecture-related changes. I also adopted
+                            AI-assisted development workflows for
+                            implementation, debugging, refactoring and
+                            requirement analysis, improving development speed
+                            and issue-resolution efficiency.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Suggested evidence</h3>
+                        <ul>
+                            <li>Fastlane configuration / CI pipeline commit</li>
+                            <li>df2837a — migration to expo-notifications</li>
+                            <li>b4e3149 — background notification success</li>
+                            <li>4e72a8b — SWR optimized fetching</li>
+                            <li>c54db70 — Android SDK 35</li>
+                            <li>
+                                c45fcb2 — Apple New Architecture package/version
+                                control
+                            </li>
+                        </ul>
+                        <div class="todo">
+                            <b>Need from you:</b> Did you complete any formal
+                            course, internal training, workshop, certificate, or
+                            documented self-learning in 2025? If yes, add its
+                            name/date here.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kpi3" class="panel">
+                <div class="grid">
+                    <div class="card">
+                        <div class="kpi-head">
+                            <div>
+                                <span class="badge">KRA 3 — CAPABILITY</span>
+                                <h2>
+                                    Role Execution, Quality & Defect Prevention
+                                </h2>
+                            </div>
+                            <div class="scorebox">
+                                <div class="score">98%</div>
+                                <div class="score-sub">Target: 95%</div>
+                            </div>
+                        </div>
+                        <div class="target">
+                            <b>Target:</b> Complete assigned work according to
+                            approved requirements and achieve at least 95%
+                            compliance with applicable review, testing, security
+                            and defect-prevention controls.
+                        </div>
+                        <h3>Evidence of quality execution</h3>
+                        <ul>
+                            <li>
+                                Extensive bug-fix and refactoring history across
+                                Android and iOS applications.
+                            </li>
+                            <li>
+                                Improved authentication and invalid-token
+                                handling, redirect behavior and sign-out flows.
+                            </li>
+                            <li>
+                                Implemented offline-state handling,
+                                loading/skeleton states and safer API/error
+                                handling.
+                            </li>
+                            <li>
+                                Fixed download permissions, key errors, list
+                                rendering issues, keyboard/safe-area issues and
+                                platform-specific UI defects.
+                            </li>
+                            <li>
+                                Handled Play Store policy violation changes and
+                                produced a corrected APK release.
+                            </li>
+                            <li>
+                                Performed repeated release/version updates for
+                                Android and iOS across Skill Jobs and IOU Mobile
+                                App.
+                            </li>
+                            <li>
+                                Removed unnecessary packages, duplicate code,
+                                debug logs and obsolete build artifacts to keep
+                                releases cleaner.
+                            </li>
+                        </ul>
+                        <h3>Recommended submission comment</h3>
+                        <div class="comment">
+                            Maintained a high level of execution and quality
+                            across assigned mobile projects through continuous
+                            validation, defect correction, platform
+                            compatibility work, error handling and release
+                            checks. I resolved authentication/token issues,
+                            notification and navigation defects, file/download
+                            permission issues, UI/layout inconsistencies,
+                            API-state problems and store-policy issues, while
+                            also performing code cleanup and maintainability
+                            refactoring. Based on completed work and
+                            defect-prevention activities, I recommend reporting
+                            98% compliance, subject to confirmation from
+                            QA/review records.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Representative evidence</h3>
+                        <table>
+                            <tr>
+                                <th>Area</th>
+                                <th>Examples</th>
+                            </tr>
+                            <tr>
+                                <td>Security/Auth</td>
+                                <td>
+                                    220c0e0 invalid token; 554717d auto
+                                    sign-out; b551eeb auth context
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Reliability</td>
+                                <td>
+                                    b135d1d offline mode; 99505de NetInfo fix;
+                                    7105088 refetch on focus/filter
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Store Compliance</td>
+                                <td>
+                                    28011da plans/benefits screen; b2971e4
+                                    release after violation fix
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Platform</td>
+                                <td>
+                                    c54db70 SDK 35; c45fcb2 Apple architecture
+                                    upgrade
+                                </td>
+                            </tr>
+                        </table>
+                        <div class="todo">
+                            <b>Need from you:</b> If your team has QA pass rate,
+                            rejected-task count, reopen count, code-review
+                            records or production defect counts, I can make 98%
+                            much more defensible.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kpi4" class="panel">
+                <div class="grid">
+                    <div class="card">
+                        <div class="kpi-head">
+                            <div>
+                                <span class="badge">KRA 4 — CAPABILITY</span>
+                                <h2>
+                                    Service Enhancement & Reusable Improvement
+                                </h2>
+                            </div>
+                            <div class="scorebox">
+                                <div class="score">4+</div>
+                                <div class="score-sub">
+                                    Target: 2 reusable improvements
+                                </div>
+                            </div>
+                        </div>
+                        <div class="target">
+                            <b>Target:</b> Implement at least two approved
+                            enhancements or reusable work assets that improve
+                            usability, reliability, responsiveness, accuracy,
+                            maintainability, supportability or future delivery
+                            consistency.
+                        </div>
+                        <h3>Reusable / service improvements implemented</h3>
+                        <ul>
+                            <li>
+                                Reusable input, dropdown and rich-text editor
+                                fields in Skill Jobs Corporate Mobile App.
+                            </li>
+                            <li>Reusable department/user-management card.</li>
+                            <li>
+                                Reusable candidate card and action components.
+                            </li>
+                            <li>Custom reusable file-picker component.</li>
+                            <li>Global applicant-fetching function.</li>
+                            <li>
+                                Shared SafeArea / CustomStatusBar patterns
+                                across many mobile screens.
+                            </li>
+                            <li>
+                                Standardized notification and navigation
+                                handling in the DCL Odoo Mobile Application.
+                            </li>
+                        </ul>
+                        <h3>Recommended submission comment</h3>
+                        <div class="comment">
+                            Implemented more than the required two
+                            reusable/service improvements across assigned
+                            applications. Key assets included reusable form
+                            controls, candidate/action components, a reusable
+                            user-management card, a custom file picker, global
+                            applicant-fetching logic and shared mobile layout
+                            patterns. These improvements reduced duplicated
+                            implementation, increased UI consistency and made
+                            future maintenance and feature delivery more
+                            efficient.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Achievement guidance</h3>
+                        <div class="good">
+                            <b>If the KPI system allows over-target count:</b>
+                            enter <b>4</b> (or the verified count you want to
+                            claim).<br /><br /><b
+                                >If the system caps achievement at target:</b
+                            >
+                            enter <b>2</b>, and explain in the comment that more
+                            than two reusable improvements were delivered.
+                        </div>
+                        <h3>Strong commit evidence</h3>
+                        <ul>
+                            <li>
+                                ed62c02 — reusable input/dropdown/rich-text
+                                fields
+                            </li>
+                            <li>fd4c387 — reusable user-management card</li>
+                            <li>
+                                d71dcef / 3871e64 — candidate/action components
+                            </li>
+                            <li>310f803 — custom file picker</li>
+                            <li>6d05971 — global applicant-fetch function</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kpi5" class="panel">
+                <div class="grid">
+                    <div class="card">
+                        <div class="kpi-head">
+                            <div>
+                                <span class="badge">KRA 5 — COMMITMENT</span>
+                                <h2>Delivery & Outcome Achievement</h2>
+                            </div>
+                            <div class="scorebox">
+                                <div class="score">96%</div>
+                                <div class="score-sub">Target: 90%</div>
+                            </div>
+                        </div>
+                        <div class="target">
+                            <b>Target:</b> Complete at least 90% of assigned
+                            deliverables and approved work outcomes within
+                            agreed scope, acceptance criteria, quality standards
+                            and timeline.
+                        </div>
+                        <h3>Delivery evidence</h3>
+                        <ul>
+                            <li>
+                                <b>Skill Jobs Corporate Mobile App:</b> job
+                                posting, applicant management, exam management,
+                                candidate management, chat, email, profile,
+                                transaction, report export, filters, AI summary
+                                and related API integrations.
+                            </li>
+                            <li>
+                                <b>Skill Jobs Mobile App:</b> company details,
+                                exam/admit-card flow, notification screens,
+                                resume updates, profile/statistics enhancements,
+                                AI interview/chat, multiple Android/iOS releases
+                                and policy-compliance release updates.
+                            </li>
+                            <li>
+                                <b>IOU Mobile App:</b> ticket flow improvements,
+                                course data fetching/UI, video player updates,
+                                platform upgrades and release work.
+                            </li>
+                            <li>
+                                <b>DCL Odoo Mobile Application:</b>
+                                multi-session domain flow, push/background
+                                notifications, session checks, notification
+                                navigation, splash/icon, Android/iOS builds.
+                            </li>
+                            <li>
+                                <b>CPCN Mobile App:</b> included in the 2025
+                                mobile application portfolio; project-specific
+                                delivery evidence can be added once its
+                                commit/task history is supplied.
+                            </li>
+                            <li>
+                                <b>HR Management App:</b> assigned project
+                                currently paused; completed work can still be
+                                referenced where applicable.
+                            </li>
+                            <li>
+                                Continuous maintenance, bug resolution and
+                                release preparation throughout the year.
+                            </li>
+                        </ul>
+                        <h3>Recommended submission comment</h3>
+                        <div class="comment">
+                            Delivered the large majority of assigned
+                            mobile-application features, enhancements,
+                            integrations, fixes and release activities across
+                            Skill Jobs Mobile App, Skill Jobs Corporate Mobile
+                            App, IOU Mobile App and other assigned applications.
+                            Work covered complete feature modules, API
+                            integrations, notification flows, mobile platform
+                            compatibility, production fixes and repeated release
+                            preparation. Based on the available delivery
+                            evidence, I recommend reporting 96% achievement,
+                            subject to confirmation against the official
+                            assigned-task list.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="todo">
+                            <b>Important:</b> Git proves substantial delivery,
+                            but not the total number of tasks assigned. To
+                            safely submit 96%, I need either your
+                            Jira/Trello/ClickUp/Redmine completion stats or your
+                            estimate of completed vs. assigned tasks.
+                        </div>
+                        <h3>Recommended evidence URL types</h3>
+                        <ul>
+                            <li>Project board filtered by your name + 2025</li>
+                            <li>
+                                Release notes / Play Console / App Store Connect
+                            </li>
+                            <li>GitHub PR list or commit history</li>
+                            <li>Manager-approved milestone / delivery sheet</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kpi6" class="panel">
+                <div class="grid">
+                    <div class="card">
+                        <div class="kpi-head">
+                            <div>
+                                <span class="badge">KRA 6 — COMMITMENT</span>
+                                <h2>Documentation, Reporting & Ownership</h2>
+                            </div>
+                            <div class="scorebox">
+                                <div class="score">100%*</div>
+                                <div class="score-sub">
+                                    Target: 100% — requires record confirmation
+                                </div>
+                            </div>
+                        </div>
+                        <div class="target">
+                            <b>Target:</b> Maintain complete/current task,
+                            technical, testing, release, support and handover
+                            records; keep status current; escalate critical
+                            blockers within one working day.
+                        </div>
+                        <h3>Evidence already visible</h3>
+                        <ul>
+                            <li>
+                                Consistent Git commit history with descriptive
+                                feature/fix/refactor/release messages.
+                            </li>
+                            <li>
+                                Version-code and release updates across Android
+                                and iOS.
+                            </li>
+                            <li>
+                                Clear maintenance ownership through iterative
+                                fixes after issues were identified.
+                            </li>
+                            <li>
+                                Release-related repository changes for Skill
+                                Jobs and IOU Mobile App.
+                            </li>
+                            <li>
+                                CI/CD automation via Fastlane can also support
+                                repeatable release documentation/logging.
+                            </li>
+                        </ul>
+                        <h3>Recommended submission comment</h3>
+                        <div class="comment">
+                            Maintained current development and release records
+                            through source control, descriptive commits,
+                            version/release updates and ongoing task follow-up
+                            across assigned mobile projects. I took ownership of
+                            implementation, maintenance, release preparation and
+                            issue resolution, and used repeatable CI/CD
+                            processes to improve consistency of release
+                            activities. Final 100% reporting should be supported
+                            with the organization’s task/status, release,
+                            testing or handover records.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="todo">
+                            <b>Need from you before final submission:</b><br />•
+                            Jira/Trello/Redmine/ClickUp screenshot or export<br />•
+                            release notes<br />• testing checklist<br />•
+                            handover/setup document<br />• support/issue
+                            records<br />• evidence that blockers were reported
+                            promptly
+                        </div>
+                        <p>
+                            <b>Recommended final value:</b> 100% only if you
+                            maintained the required records consistently.
+                            Otherwise use the actual compliance level.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kpi7" class="panel">
+                <div class="grid">
+                    <div class="card">
+                        <div class="kpi-head">
+                            <div>
+                                <span class="badge">KRA 7 — COMMITMENT</span>
+                                <h2>
+                                    Stakeholder Service, Reliability & Feedback
+                                </h2>
+                            </div>
+                            <div class="scorebox">
+                                <div class="score">95%</div>
+                                <div class="score-sub">Target: 90%</div>
+                            </div>
+                        </div>
+                        <div class="target">
+                            <b>Target:</b> Meet at least 90% of applicable
+                            service, response, reliability and feedback-closure
+                            targets with clear communication and evidence of
+                            resolution.
+                        </div>
+                        <h3>Relevant work completed</h3>
+                        <ul>
+                            <li>
+                                Resolved Play Store policy-related payment-flow
+                                issues and prepared a corrected Skill Jobs
+                                release.
+                            </li>
+                            <li>
+                                Improved notification reliability, background
+                                handling, session checks and notification-driven
+                                navigation, especially in the
+                                <b>DCL Odoo Mobile Application</b>.
+                            </li>
+                            <li>
+                                Added/updated ticket workflow behavior in IOU
+                                Mobile App, including close-ticket functionality
+                                and dynamic stage handling.
+                            </li>
+                            <li>
+                                Fixed multiple user-facing issues involving
+                                keyboard behavior, safe areas, image rendering,
+                                profile flows, downloads, filters and
+                                authentication.
+                            </li>
+                            <li>
+                                Handled ongoing feedback-driven UI and
+                                functional updates across Skill Jobs and
+                                Corporate apps.
+                            </li>
+                        </ul>
+                        <h3>Recommended submission comment</h3>
+                        <div class="comment">
+                            Maintained strong service and feedback closure
+                            across assigned applications by responding to
+                            operational issues, policy-compliance requirements,
+                            production/release concerns and user-facing defects.
+                            I resolved store-policy issues, notification/session
+                            reliability problems, ticket/workflow issues,
+                            platform-specific UI defects and multiple functional
+                            feedback items. Based on the available evidence, I
+                            recommend 95% achievement, subject to confirmation
+                            against formal SLA/feedback records.
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Best evidence examples</h3>
+                        <ul>
+                            <li>
+                                b2971e4 — APK release after policy violation fix
+                            </li>
+                            <li>
+                                28011da — Plans & Benefits screen avoiding
+                                payment-policy violation
+                            </li>
+                            <li>b4e3149 — background notification success</li>
+                            <li>c1511f1 — notification-driven navigation</li>
+                            <li>
+                                a3becbc — close ticket functionality with
+                                confirmation
+                            </li>
+                        </ul>
+                        <div class="todo">
+                            <b>Need from you:</b> If you have stakeholder chats,
+                            QA tickets, support tickets or issue tracker items
+                            showing request → response → closure, I can
+                            strengthen 95% significantly.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="info" class="panel">
+                <div class="card">
+                    <h2>Information I still need from you</h2>
+                    <p>
+                        These items will let me convert this from a strong
+                        evidence-based draft into a final KPI submission with
+                        defensible percentages:
+                    </p>
+                    <ol>
+                        <li>
+                            <b>Fastlane CI/CD details:</b> confirm whether it is
+                            configured for Skill Jobs Mobile App, Skill Jobs
+                            Corporate Mobile App and IOU Mobile App, what
+                            lanes/actions you created, and an approximate
+                            before-vs-after time/step saving.
+                        </li>
+                        <li>
+                            <b>Task completion ratio:</b> approximately how many
+                            assigned 2025 tasks/features were completed,
+                            delayed, cancelled or incomplete.
+                        </li>
+                        <li>
+                            <b>Formal task tracker:</b>
+                            Jira/Trello/Redmine/ClickUp/Asana or internal system
+                            screenshots/exports, if available.
+                        </li>
+                        <li>
+                            <b>Learning records:</b> any course, workshop,
+                            internal training, certificate or documented
+                            self-learning completed in 2025.
+                        </li>
+                        <li>
+                            <b>AI adoption:</b> which AI tools were
+                            officially/regularly used (e.g. ChatGPT, Claude,
+                            Cursor, GitHub Copilot), and how they helped your
+                            development workflow.
+                        </li>
+                        <li>
+                            <b>QA/testing records:</b> test checklists, QA
+                            acceptance, reopened bugs, production issue counts
+                            or review records.
+                        </li>
+                        <li>
+                            <b>Documentation records:</b> README/setup docs,
+                            release notes, handover notes, support notes or
+                            technical documents you maintained.
+                        </li>
+                        <li>
+                            <b>CPCN Mobile App evidence:</b> please provide its
+                            2025 commit history or major completed tasks so I
+                            can include it with the same depth as the other
+                            projects.
+                        </li>
+                        <li>
+                            <b>HR Management App evidence:</b> what was
+                            completed before the project was paused, if you want
+                            those contributions counted.
+                        </li>
+                        <li>
+                            <b>Stakeholder feedback:</b> examples of
+                            manager/client/QA requests that you resolved,
+                            ideally with ticket/chat links.
+                        </li>
+                    </ol>
+                    <div class="good">
+                        <b>You already have strong source-control evidence.</b>
+                        The missing information is mainly needed to justify the
+                        percentage-style KPIs (#3, #5, #6, #7) and the
+                        measurable before/after statement in KPI #1.
+                    </div>
+                </div>
+            </section>
+
+            <div class="footer">
+                Prepared from 2025 development evidence supplied by the
+                employee. Verify percentages against official organizational
+                records before final submission.
+            </div>
+        </main>
+
+        <script>
+            document.querySelectorAll(".tab").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    document
+                        .querySelectorAll(".tab")
+                        .forEach((b) => b.classList.remove("active"));
+                    document
+                        .querySelectorAll(".panel")
+                        .forEach((p) => p.classList.remove("active"));
+                    btn.classList.add("active");
+                    document
+                        .getElementById(btn.dataset.tab)
+                        .classList.add("active");
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                });
+            });
+        </script>
+    </body>
+</html>
