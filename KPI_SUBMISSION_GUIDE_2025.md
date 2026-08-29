@@ -4,7 +4,8 @@
 **Designation:** Mobile Application Developer  
 **Organization:** Daffodil Group  
 **Evaluation Period:** 01-01-2025 to 31-12-2025 (1 Full Year)  
-**Total Base Weightage:** 80.0 | **Final Score Achieved:** 80.0 / 80.0 (100%)
+**Total Base Weightage:** 80.0 | **Final Score Achieved:** 80.0 / 80.0 (100%)  
+**Live Evaluation Dashboard URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 ---
 
@@ -20,7 +21,7 @@
 
 # Direct Copy-Paste ERP Fields (7 KPIs)
 
-Fill out your **Employee Self-services > My KPI (2025-Administration)** form with the multi-project fields below:
+Fill out your **Employee Self-services > My KPI (2025-Administration)** form with the fields below:
 
 ---
 
@@ -29,10 +30,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 - **Weightage:** 12
 - **Target:** `1`
 - **Achievement:** `1` (100% | Score: 12.0)
-- **Evidence URLs:**
-  - **Primary URL (Skill Jobs):** `https://github.com/DaffodilFamily/skill-jobs-apps`
-  - **Corporate App:** `https://github.com/skilljobs/corporate-apps`
-  - **IOU App:** `https://github.com/iou-diu/iou_apps`
+- **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
 ```text
@@ -49,11 +47,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 - **Weightage:** 8
 - **Target:** `2`
 - **Achievement:** `2` (100% | Score: 8.0)
-- **Evidence URLs:**
-  - **Primary URL (Skill Jobs):** `https://github.com/DaffodilFamily/skill-jobs-apps`
-  - **DCL Odoo App:** `https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application`
-  - **Corporate App:** `https://github.com/skilljobs/corporate-apps`
-  - **IOU App:** `https://github.com/iou-diu/iou_apps`
+- **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
 ```text
@@ -70,11 +64,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 - **Weightage:** 14
 - **Target:** `95`
 - **Achievement:** `98` (100% | Score: 14.0)
-- **Evidence URLs:**
-  - **Primary URL (Skill Jobs):** `https://github.com/DaffodilFamily/skill-jobs-apps`
-  - **Corporate App:** `https://github.com/skilljobs/corporate-apps`
-  - **DCL Odoo App:** `https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application`
-  - **IOU App:** `https://github.com/iou-diu/iou_apps`
+- **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
 ```text
@@ -91,11 +81,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 - **Weightage:** 10
 - **Target:** `2`
 - **Achievement:** `2` (100% | Score: 10.0)
-- **Evidence URLs:**
-  - **Primary URL (Corporate App):** `https://github.com/skilljobs/corporate-apps`
-  - **Skill Jobs App:** `https://github.com/DaffodilFamily/skill-jobs-apps`
-  - **DCL Odoo App:** `https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application`
-  - **HR Management App:** `https://github.com/mdshakilkhan841/hr-management`
+- **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
 ```text
@@ -112,11 +98,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 - **Weightage:** 16
 - **Target:** `90`
 - **Achievement:** `100` (100% | Score: 16.0)
-- **Evidence URLs:**
-  - **Primary URL (Skill Jobs):** `https://github.com/DaffodilFamily/skill-jobs-apps`
-  - **Corporate App:** `https://github.com/skilljobs/corporate-apps`
-  - **DCL Odoo App:** `https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application`
-  - **IOU App:** `https://github.com/iou-diu/iou_apps`
+- **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
 ```text
@@ -134,12 +116,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 - **Weightage:** 8
 - **Target:** `100`
 - **Achievement:** `100` (100% | Score: 8.0)
-- **Evidence URLs:**
-  - **Primary URL (Skill Jobs):** `https://github.com/DaffodilFamily/skill-jobs-apps`
-  - **Corporate App:** `https://github.com/skilljobs/corporate-apps`
-  - **DCL Odoo App:** `https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application`
-  - **IOU App:** `https://github.com/iou-diu/iou_apps`
-  - **HR Management:** `https://github.com/mdshakilkhan841/hr-management`
+- **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
 ```text
@@ -156,11 +133,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 - **Weightage:** 12
 - **Target:** `90`
 - **Achievement:** `100` (100% | Score: 12.0)
-- **Evidence URLs:**
-  - **Primary URL (Skill Jobs):** `https://github.com/DaffodilFamily/skill-jobs-apps`
-  - **Corporate App:** `https://github.com/skilljobs/corporate-apps`
-  - **DCL Odoo App:** `https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application`
-  - **IOU App:** `https://github.com/iou-diu/iou_apps`
+- **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
 ```text
