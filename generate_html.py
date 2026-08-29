@@ -67,7 +67,7 @@ html_template = f"""<!doctype html>
         .top-navbar {{
             background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #1e3a8a 100%);
             color: #ffffff;
-            padding: 2rem 2rem 1.75rem;
+            padding: 2.2rem 2rem 2rem;
             box-shadow: var(--shadow-lg);
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }}
@@ -90,10 +90,10 @@ html_template = f"""<!doctype html>
 
         .profile-info h1 {{
             font-family: var(--font-display);
-            font-size: 1.65rem;
+            font-size: 1.75rem;
             font-weight: 800;
             letter-spacing: -0.02em;
-            margin-bottom: 0.2rem;
+            margin-bottom: 0.3rem;
             display: flex;
             align-items: center;
             gap: 0.65rem;
@@ -112,7 +112,7 @@ html_template = f"""<!doctype html>
         }}
 
         .profile-info p {{
-            font-size: 0.9rem;
+            font-size: 0.92rem;
             color: #cbd5e1;
         }}
 
@@ -126,7 +126,7 @@ html_template = f"""<!doctype html>
             display: inline-flex;
             align-items: center;
             gap: 0.45rem;
-            padding: 0.6rem 1.15rem;
+            padding: 0.65rem 1.25rem;
             border-radius: var(--radius-md);
             font-weight: 600;
             font-size: 0.88rem;
@@ -162,7 +162,7 @@ html_template = f"""<!doctype html>
         .app-container {{
             max-width: 1440px;
             margin: 0 auto;
-            padding: 1.75rem 1.5rem 4rem;
+            padding: 2rem 1.5rem 4rem;
         }}
 
         /* Executive Metrics Grid */
@@ -170,13 +170,13 @@ html_template = f"""<!doctype html>
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
             gap: 1rem;
-            margin-bottom: 1.75rem;
+            margin-bottom: 2rem;
         }}
 
         .metric-card {{
             background: var(--card-bg);
             border-radius: var(--radius-lg);
-            padding: 1.25rem 1.4rem;
+            padding: 1.35rem 1.4rem;
             border: 1px solid var(--line);
             box-shadow: var(--shadow-sm);
             position: relative;
@@ -221,122 +221,6 @@ html_template = f"""<!doctype html>
             color: var(--ink-secondary);
         }}
 
-        /* ERP Hub */
-        .erp-hub {{
-            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
-            border: 1px solid #cbd5e1;
-            border-radius: var(--radius-xl);
-            padding: 1.5rem 1.75rem;
-            margin-bottom: 2rem;
-            box-shadow: var(--shadow-sm);
-        }}
-
-        .erp-hub-header {{
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 0.75rem;
-            margin-bottom: 1.25rem;
-            padding-bottom: 0.85rem;
-            border-bottom: 1px solid var(--line);
-        }}
-
-        .erp-hub-header h2 {{
-            font-family: var(--font-display);
-            font-size: 1.3rem;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }}
-
-        .erp-kpi-row {{
-            background: #ffffff;
-            border: 1px solid var(--line);
-            border-radius: var(--radius-md);
-            padding: 1.1rem 1.25rem;
-            margin-bottom: 0.85rem;
-            display: grid;
-            grid-template-columns: 2.5fr 1fr 1fr 2.2fr;
-            gap: 1rem;
-            align-items: center;
-            transition: all 0.15s ease;
-        }}
-
-        .erp-kpi-row:hover {{
-            border-color: #93c5fd;
-            box-shadow: 0 3px 10px rgba(59, 130, 246, 0.08);
-        }}
-
-        .kpi-title-block h4 {{
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--ink-primary);
-            margin-bottom: 0.15rem;
-        }}
-
-        .kpi-title-block span {{
-            font-size: 0.78rem;
-            color: var(--ink-muted);
-            font-weight: 500;
-        }}
-
-        .kpi-stat-chip {{
-            background: var(--line-light);
-            padding: 0.45rem 0.75rem;
-            border-radius: var(--radius-sm);
-            text-align: center;
-        }}
-
-        .kpi-stat-chip .lbl {{
-            font-size: 0.68rem;
-            font-weight: 700;
-            color: var(--ink-muted);
-            text-transform: uppercase;
-        }}
-
-        .kpi-stat-chip .val {{
-            font-size: 1.05rem;
-            font-weight: 800;
-            color: var(--primary);
-        }}
-
-        .copy-actions-group {{
-            display: flex;
-            gap: 0.45rem;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-        }}
-
-        .copy-btn {{
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            padding: 0.45rem 0.75rem;
-            font-size: 0.78rem;
-            font-weight: 600;
-            border-radius: var(--radius-sm);
-            border: 1px solid #cbd5e1;
-            background: #ffffff;
-            color: var(--ink-secondary);
-            cursor: pointer;
-            transition: all 0.15s ease;
-        }}
-
-        .copy-btn:hover {{
-            background: var(--primary-soft);
-            color: var(--primary-light);
-            border-color: #93c5fd;
-        }}
-
-        .copy-btn.copied {{
-            background: var(--success-soft);
-            color: var(--success);
-            border-color: #a7f3d0;
-        }}
-
         /* Navigation Tabs */
         .tab-nav-wrapper {{
             position: sticky;
@@ -349,7 +233,7 @@ html_template = f"""<!doctype html>
             display: flex;
             gap: 0.35rem;
             overflow-x: auto;
-            padding: 0.4rem;
+            padding: 0.45rem;
             background: #ffffff;
             border: 1px solid var(--line);
             border-radius: var(--radius-lg);
@@ -357,8 +241,8 @@ html_template = f"""<!doctype html>
         }}
 
         .tab-btn {{
-            padding: 0.6rem 1rem;
-            font-size: 0.85rem;
+            padding: 0.65rem 1.1rem;
+            font-size: 0.86rem;
             font-weight: 600;
             border-radius: var(--radius-md);
             border: none;
@@ -398,15 +282,15 @@ html_template = f"""<!doctype html>
         /* Detail Cards & Grids */
         .kpi-detail-layout {{
             display: grid;
-            grid-template-columns: 1.35fr 1fr;
-            gap: 1.25rem;
+            grid-template-columns: 1.45fr 1fr;
+            gap: 1.35rem;
             margin-bottom: 1.75rem;
         }}
 
         .detail-card {{
             background: var(--card-bg);
             border-radius: var(--radius-xl);
-            padding: 1.75rem;
+            padding: 1.85rem;
             border: 1px solid var(--line);
             box-shadow: var(--shadow-sm);
         }}
@@ -436,7 +320,7 @@ html_template = f"""<!doctype html>
 
         .detail-card-header h2 {{
             font-family: var(--font-display);
-            font-size: 1.45rem;
+            font-size: 1.5rem;
             font-weight: 800;
             color: var(--ink-primary);
         }}
@@ -445,7 +329,7 @@ html_template = f"""<!doctype html>
             text-align: right;
             background: linear-gradient(135deg, var(--success-soft), #ffffff);
             border: 1px solid #bbf7d0;
-            padding: 0.6rem 1.1rem;
+            padding: 0.6rem 1.15rem;
             border-radius: var(--radius-md);
         }}
 
@@ -474,7 +358,7 @@ html_template = f"""<!doctype html>
         .ribbon-tag {{
             background: #f1f5f9;
             border: 1px solid #e2e8f0;
-            padding: 0.35rem 0.75rem;
+            padding: 0.35rem 0.8rem;
             border-radius: 999px;
             font-size: 0.8rem;
             font-weight: 600;
@@ -486,10 +370,10 @@ html_template = f"""<!doctype html>
         }}
 
         .section-title-sm {{
-            font-size: 1.02rem;
+            font-size: 1.05rem;
             font-weight: 700;
             color: var(--ink-primary);
-            margin: 1.25rem 0 0.75rem;
+            margin: 1.35rem 0 0.75rem;
             display: flex;
             align-items: center;
             gap: 0.45rem;
@@ -503,10 +387,10 @@ html_template = f"""<!doctype html>
         .feature-list li {{
             position: relative;
             padding-left: 1.6rem;
-            margin-bottom: 0.75rem;
+            margin-bottom: 0.85rem;
             font-size: 0.92rem;
             color: var(--ink-secondary);
-            line-height: 1.5;
+            line-height: 1.55;
         }}
 
         .feature-list li strong {{
@@ -530,7 +414,7 @@ html_template = f"""<!doctype html>
             padding: 1.25rem 1.4rem;
             margin-top: 1.25rem;
             font-size: 0.9rem;
-            line-height: 1.6;
+            line-height: 1.65;
             color: var(--ink-primary);
         }}
 
@@ -541,9 +425,6 @@ html_template = f"""<!doctype html>
             letter-spacing: 0.05em;
             color: var(--primary-light);
             margin-bottom: 0.6rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
         }}
 
         .comment-text-content {{
@@ -557,7 +438,7 @@ html_template = f"""<!doctype html>
             padding: 0;
             display: flex;
             flex-direction: column;
-            gap: 0.5rem;
+            gap: 0.55rem;
             margin-top: 0.5rem;
         }}
 
@@ -565,10 +446,10 @@ html_template = f"""<!doctype html>
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0.5rem 0.75rem;
+            padding: 0.6rem 0.85rem;
             background: var(--line-light);
             border-radius: var(--radius-sm);
-            font-size: 0.82rem;
+            font-size: 0.84rem;
         }}
 
         .multi-repo-item a {{
@@ -592,7 +473,7 @@ html_template = f"""<!doctype html>
         .project-card {{
             background: #ffffff;
             border-radius: var(--radius-xl);
-            padding: 1.5rem;
+            padding: 1.65rem;
             border: 1px solid var(--line);
             box-shadow: var(--shadow-sm);
             display: flex;
@@ -616,7 +497,7 @@ html_template = f"""<!doctype html>
 
         .project-title {{
             font-family: var(--font-display);
-            font-size: 1.18rem;
+            font-size: 1.22rem;
             font-weight: 700;
             color: var(--ink-primary);
         }}
@@ -738,36 +619,8 @@ html_template = f"""<!doctype html>
         .type-pill.ChoreBuild {{ background: #f1f5f9; color: #475569; }}
         .type-pill.Documentation {{ background: #ecfdf5; color: #059669; }}
 
-        /* Toast */
-        .toast-msg {{
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            background: #0f172a;
-            color: #ffffff;
-            padding: 0.75rem 1.25rem;
-            border-radius: var(--radius-md);
-            font-size: 0.88rem;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
-            z-index: 9999;
-            transform: translateY(80px);
-            opacity: 0;
-            transition: all 0.25s ease;
-        }}
-
-        .toast-msg.show {{
-            transform: translateY(0);
-            opacity: 1;
-        }}
-
         @media (max-width: 1024px) {{
             .kpi-detail-layout {{ grid-template-columns: 1fr; }}
-            .erp-kpi-row {{ grid-template-columns: 1fr; }}
-            .copy-actions-group {{ justify-content: flex-start; }}
         }}
     </style>
 </head>
@@ -780,18 +633,15 @@ html_template = f"""<!doctype html>
                 <div class="profile-info">
                     <h1>
                         MD SHAKIL KHAN 
-                        <span class="employee-pill">ID: 710003676</span>
+                        <span class="employee-pill">Employee ID: 710003676</span>
                     </h1>
                     <p>Mobile Application Developer • Daffodil Group (Administration) • Annual KPI Evaluation 2025</p>
                 </div>
             </div>
             <div class="header-actions">
                 <button class="btn btn-glass" onclick="window.print()">
-                    🖨️ Print / PDF
+                    🖨️ Print / Save as PDF
                 </button>
-                <a href="#erp-section" class="btn btn-primary">
-                    📋 ERP Quick-Copy Center
-                </a>
             </div>
         </div>
     </header>
@@ -827,174 +677,15 @@ html_template = f"""<!doctype html>
             </div>
         </section>
 
-        <!-- ERP One-Click Submission Center -->
-        <section id="erp-section" class="erp-hub">
-            <div class="erp-hub-header">
-                <div>
-                    <h2>⚡ ERP Quick-Copy Submission Center</h2>
-                    <p style="color: var(--ink-secondary); font-size: 0.88rem; margin-top: 0.15rem;">
-                        One-click copy point-based text & live report evidence link (<code>https://mdshakilkhan841.github.io/710003676-kpi25/</code>) into your <strong>Employee Self-services (My KPI)</strong> form.
-                    </p>
-                </div>
-            </div>
-
-            <!-- KPI Row 1 -->
-            <div class="erp-kpi-row">
-                <div class="kpi-title-block">
-                    <h4>1. Operational Efficiency</h4>
-                    <span>Fastlane CI/CD, SWR Caching & Layout Standardization</span>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Weight / Target</div>
-                    <div class="val">12% / 1</div>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">1 (12.0)</div>
-                </div>
-                <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('1', this)">Copy Ach: 1</button>
-                    <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
-                    <button class="copy-btn" onclick="copyFromElement('kpi1-comment', this)">Copy Comment</button>
-                </div>
-            </div>
-
-            <!-- KPI Row 2 -->
-            <div class="erp-kpi-row">
-                <div class="kpi-title-block">
-                    <h4>2. Professional Growth & Tool Adoption</h4>
-                    <span>Push Notifications (Skill Jobs & DCL), AI Tools & Modern Arch</span>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Weight / Target</div>
-                    <div class="val">8% / 2</div>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">2 (8.0)</div>
-                </div>
-                <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('2', this)">Copy Ach: 2</button>
-                    <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
-                    <button class="copy-btn" onclick="copyFromElement('kpi2-comment', this)">Copy Comment</button>
-                </div>
-            </div>
-
-            <!-- KPI Row 3 -->
-            <div class="erp-kpi-row">
-                <div class="kpi-title-block">
-                    <h4>3. Quality & Defect Prevention</h4>
-                    <span>App Stability, Play Store Compliance & Defensive Architecture</span>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Weight / Target</div>
-                    <div class="val">14% / 95</div>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">95 (14.0)</div>
-                </div>
-                <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('95', this)">Copy Ach: 95</button>
-                    <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
-                    <button class="copy-btn" onclick="copyFromElement('kpi3-comment', this)">Copy Comment</button>
-                </div>
-            </div>
-
-            <!-- KPI Row 4 -->
-            <div class="erp-kpi-row">
-                <div class="kpi-title-block">
-                    <h4>4. Service Enhancement & Reusable Improvement</h4>
-                    <span>Corporate Form UI Suite, Reusable Push Helpers & Multi-Domain Engine</span>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Weight / Target</div>
-                    <div class="val">10% / 2</div>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">2 (10.0)</div>
-                </div>
-                <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('2', this)">Copy Ach: 2</button>
-                    <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
-                    <button class="copy-btn" onclick="copyFromElement('kpi4-comment', this)">Copy Comment</button>
-                </div>
-            </div>
-
-            <!-- KPI Row 5 -->
-            <div class="erp-kpi-row">
-                <div class="kpi-title-block">
-                    <h4>5. Delivery & Outcome Achievement</h4>
-                    <span>Full Lifecycle Delivery Across 6 Apps, Store Releases & ATS</span>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Weight / Target</div>
-                    <div class="val">16% / 90</div>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">90 (16.0)</div>
-                </div>
-                <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('90', this)">Copy Ach: 90</button>
-                    <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
-                    <button class="copy-btn" onclick="copyFromElement('kpi5-comment', this)">Copy Comment</button>
-                </div>
-            </div>
-
-            <!-- KPI Row 6 -->
-            <div class="erp-kpi-row">
-                <div class="kpi-title-block">
-                    <h4>6. Documentation, Reporting & Ownership</h4>
-                    <span>Full Portfolio Documentation, AGENTS.md, Git Traceability & Version Logs</span>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Weight / Target</div>
-                    <div class="val">8% / 100</div>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">100 (8.0)</div>
-                </div>
-                <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('100', this)">Copy Ach: 100</button>
-                    <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
-                    <button class="copy-btn" onclick="copyFromElement('kpi6-comment', this)">Copy Comment</button>
-                </div>
-            </div>
-
-            <!-- KPI Row 7 -->
-            <div class="erp-kpi-row">
-                <div class="kpi-title-block">
-                    <h4>7. Stakeholder Service & Feedback</h4>
-                    <span>100% QA Ticket Closure, Emergency Store Turnaround & Reliability</span>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Weight / Target</div>
-                    <div class="val">12% / 90</div>
-                </div>
-                <div class="kpi-stat-chip">
-                    <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">90 (12.0)</div>
-                </div>
-                <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('90', this)">Copy Ach: 90</button>
-                    <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
-                    <button class="copy-btn" onclick="copyFromElement('kpi7-comment', this)">Copy Comment</button>
-                </div>
-            </div>
-        </section>
-
         <!-- Sticky Tabs Navigation -->
         <div class="tab-nav-wrapper">
             <nav class="tabs-header">
-                <button class="tab-btn active" data-tab="tab-kpi1">1. Efficiency</button>
+                <button class="tab-btn active" data-tab="tab-kpi1">1. Operational Efficiency</button>
                 <button class="tab-btn" data-tab="tab-kpi2">2. Tool Adoption</button>
-                <button class="tab-btn" data-tab="tab-kpi3">3. Quality Control</button>
-                <button class="tab-btn" data-tab="tab-kpi4">4. Reusable Assets</button>
-                <button class="tab-btn" data-tab="tab-kpi5">5. Delivery</button>
-                <button class="tab-btn" data-tab="tab-kpi6">6. Documentation</button>
+                <button class="tab-btn" data-tab="tab-kpi3">3. Quality & Defect Prevention</button>
+                <button class="tab-btn" data-tab="tab-kpi4">4. Reusable Improvements</button>
+                <button class="tab-btn" data-tab="tab-kpi5">5. Delivery & Outcomes</button>
+                <button class="tab-btn" data-tab="tab-kpi6">6. Documentation & Ownership</button>
                 <button class="tab-btn" data-tab="tab-kpi7">7. Stakeholder Service</button>
                 <button class="tab-btn" data-tab="tab-portfolio">📱 Mobile Portfolio (6)</button>
                 <button class="tab-btn" data-tab="tab-audit">🔍 Git Audit Log (677)</button>
@@ -1031,11 +722,8 @@ html_template = f"""<!doctype html>
                     </ul>
 
                     <div class="comment-display-box">
-                        <h5>
-                            <span>ERP Comment (Ready to Paste)</span>
-                            <button class="copy-btn" onclick="copyFromElement('kpi1-comment', this)">Copy</button>
-                        </h5>
-                        <div id="kpi1-comment" class="comment-text-content">• CI/CD & Release Automation: Implemented Fastlane automation across Skill Jobs, Corporate App, and IOU App to streamline Android and iOS build packaging, reducing release turnaround from ~60m to ~12m.
+                        <h5>Executive Summary & Justification</h5>
+                        <div class="comment-text-content">• CI/CD & Release Automation: Implemented Fastlane automation across Skill Jobs, Corporate App, and IOU App to streamline Android and iOS build packaging, reducing release turnaround from ~60m to ~12m.
 • Performance & Caching Architecture: Standardized client-side data fetching and SWR caching in Corporate App, significantly optimizing network load and screen responsiveness.
 • Mobile Layout Standardization: Built unified SafeArea and status bar architectures across 25+ screens in Skill Jobs and HR Management, eliminating cross-device layout regressions and UI rework.
 • Engineering Workflow Standards: Established developer guidelines and AI agent workflow rules to accelerate recurring feature development and code verification.</div>
@@ -1052,16 +740,16 @@ html_template = f"""<!doctype html>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
-                            <span><strong>Live Evaluation Report:</strong> GitHub Pages Link</span>
-                            <a href="https://mdshakilkhan841.github.io/710003676-kpi25/" target="_blank">Open Live Site →</a>
-                        </li>
-                        <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Primary App & Layout</span>
                             <a href="https://github.com/DaffodilFamily/skill-jobs-apps" target="_blank">View Repo →</a>
                         </li>
                         <li class="multi-repo-item">
                             <span><strong>Corporate App:</strong> Fastlane & SWR</span>
                             <a href="https://github.com/skilljobs/corporate-apps" target="_blank">View Repo →</a>
+                        </li>
+                        <li class="multi-repo-item">
+                            <span><strong>IOU Apps:</strong> Fastlane CI/CD</span>
+                            <a href="https://github.com/iou-diu/iou_apps" target="_blank">View Repo →</a>
                         </li>
                     </ul>
                 </div>
@@ -1098,11 +786,8 @@ html_template = f"""<!doctype html>
                     </ul>
 
                     <div class="comment-display-box">
-                        <h5>
-                            <span>ERP Comment (Ready to Paste)</span>
-                            <button class="copy-btn" onclick="copyFromElement('kpi2-comment', this)">Copy</button>
-                        </h5>
-                        <div id="kpi2-comment" class="comment-text-content">• Push Notification Ecosystem: Engineered end-to-end FCM push notification architectures across both Skill Jobs App (background messaging & notification helper) and DCL Odoo App (Expo Notifications + quit-state deep linking).
+                        <h5>Executive Summary & Justification</h5>
+                        <div class="comment-text-content">• Push Notification Ecosystem: Engineered end-to-end FCM push notification architectures across both Skill Jobs App (background messaging & notification helper) and DCL Odoo App (Expo Notifications + quit-state deep linking).
 • AI-Powered Engineering: Adopted modern AI coding and agentic workflows (Antigravity IDE, Claude, Copilot) to accelerate prototyping, refactoring, and code verification.
 • Modern Mobile Capabilities: Integrated real-time WebRTC media communication and Speech-to-Text for Skill Jobs AI Interview, along with RevenueCat in-app subscriptions.
 • Platform Modernization: Upgraded mobile toolchains to Apple New Architecture, React Native 0.81+, and latest Android SDK standards across IOU and Skill Jobs.</div>
@@ -1119,16 +804,16 @@ html_template = f"""<!doctype html>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
-                            <span><strong>Live Evaluation Report:</strong> GitHub Pages Link</span>
-                            <a href="https://mdshakilkhan841.github.io/710003676-kpi25/" target="_blank">Open Live Site →</a>
-                        </li>
-                        <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> FCM Push & WebRTC</span>
                             <a href="https://github.com/DaffodilFamily/skill-jobs-apps" target="_blank">View Repo →</a>
                         </li>
                         <li class="multi-repo-item">
                             <span><strong>DCL Odoo App:</strong> Expo Notifications & FCM</span>
                             <a href="https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application" target="_blank">View Repo →</a>
+                        </li>
+                        <li class="multi-repo-item">
+                            <span><strong>IOU Apps:</strong> Apple New Architecture</span>
+                            <a href="https://github.com/iou-diu/iou_apps" target="_blank">View Repo →</a>
                         </li>
                     </ul>
                 </div>
@@ -1165,11 +850,8 @@ html_template = f"""<!doctype html>
                     </ul>
 
                     <div class="comment-display-box">
-                        <h5>
-                            <span>ERP Comment (Ready to Paste)</span>
-                            <button class="copy-btn" onclick="copyFromElement('kpi3-comment', this)">Copy</button>
-                        </h5>
-                        <div id="kpi3-comment" class="comment-text-content">• Proactive Defect Resolution: Maintained high stability across Skill Jobs, Corporate App, DCL, and IOU by fixing runtime crashes, memory leaks, session timeouts, and UI layout defects.
+                        <h5>Executive Summary & Justification</h5>
+                        <div class="comment-text-content">• Proactive Defect Resolution: Maintained high stability across Skill Jobs, Corporate App, DCL, and IOU by fixing runtime crashes, memory leaks, session timeouts, and UI layout defects.
 • Play Store Compliance Remediation: Led compliance remediation for Google Play billing policies in Skill Jobs, redesigning subscription flows to prevent app suspension and secure certified store releases.
 • Defensive App Architecture: Implemented robust offline state handlers, token validation interceptors, graceful error fallbacks, and skeleton loaders across active apps.
 • Release Verification & QA Support: Conducted thorough release testing and validation to achieve 95% quality compliance with zero major post-release outages.</div>
@@ -1185,10 +867,6 @@ html_template = f"""<!doctype html>
                     </ul>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
                     <ul class="multi-repo-list">
-                        <li class="multi-repo-item">
-                            <span><strong>Live Evaluation Report:</strong> GitHub Pages Link</span>
-                            <a href="https://mdshakilkhan841.github.io/710003676-kpi25/" target="_blank">Open Live Site →</a>
-                        </li>
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Play Store Policy Overhaul</span>
                             <a href="https://github.com/DaffodilFamily/skill-jobs-apps" target="_blank">View Repo →</a>
@@ -1232,11 +910,8 @@ html_template = f"""<!doctype html>
                     </ul>
 
                     <div class="comment-display-box">
-                        <h5>
-                            <span>ERP Comment (Ready to Paste)</span>
-                            <button class="copy-btn" onclick="copyFromElement('kpi4-comment', this)">Copy</button>
-                        </h5>
-                        <div id="kpi4-comment" class="comment-text-content">• Reusable UI Component System: Engineered a centralized suite of form controls, searchable pickers, rich-text editors, and file uploaders across Corporate App to accelerate feature delivery.
+                        <h5>Executive Summary & Justification</h5>
+                        <div class="comment-text-content">• Reusable UI Component System: Engineered a centralized suite of form controls, searchable pickers, rich-text editors, and file uploaders across Corporate App to accelerate feature delivery.
 • Reusable Notification & Layout Architecture: Built modular PushNotificationHelper and GradientStatusBar components in Skill Jobs, and reusable multi-tenant domain switchers in DCL App.
 • Modular Candidate & Management Cards: Developed reusable candidate cards with action triggers (call, email, status change) and department cards for corporate workflows.
 • Centralized Data & Session Utilities: Standardized global applicant-fetching logic with SWR caching and modular session validation across mobile products.</div>
@@ -1252,10 +927,6 @@ html_template = f"""<!doctype html>
                     </ul>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
                     <ul class="multi-repo-list">
-                        <li class="multi-repo-item">
-                            <span><strong>Live Evaluation Report:</strong> GitHub Pages Link</span>
-                            <a href="https://mdshakilkhan841.github.io/710003676-kpi25/" target="_blank">Open Live Site →</a>
-                        </li>
                         <li class="multi-repo-item">
                             <span><strong>Corporate App:</strong> Form & Candidate Components</span>
                             <a href="https://github.com/skilljobs/corporate-apps" target="_blank">View Repo →</a>
@@ -1300,11 +971,8 @@ html_template = f"""<!doctype html>
                     </ul>
 
                     <div class="comment-display-box">
-                        <h5>
-                            <span>ERP Comment (Ready to Paste)</span>
-                            <button class="copy-btn" onclick="copyFromElement('kpi5-comment', this)">Copy</button>
-                        </h5>
-                        <div id="kpi5-comment" class="comment-text-content">• Full Lifecycle Product Delivery: Delivered and maintained 6 mobile applications covering recruitment, higher education, enterprise ERP, and corporate HR throughout 2025.
+                        <h5>Executive Summary & Justification</h5>
+                        <div class="comment-text-content">• Full Lifecycle Product Delivery: Delivered and maintained 6 mobile applications covering recruitment, higher education, enterprise ERP, and corporate HR throughout 2025.
 • Skill Jobs Mobile App: Delivered AI Chat, WebRTC Video Interview, Push Notifications, Resume Builder, dynamic statistics, and regular production store releases.
 • Skill Jobs Corporate App: Delivered end-to-end recruitment ATS including job posting, candidate tracking, exam management, and AI candidate summaries.
 • Enterprise & Education Apps: Delivered multi-domain ERP mobility for DCL Odoo, course streaming and ticketing upgrades for IOU App, and maintained live production support.
@@ -1323,10 +991,6 @@ html_template = f"""<!doctype html>
                     </ul>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
                     <ul class="multi-repo-list">
-                        <li class="multi-repo-item">
-                            <span><strong>Live Evaluation Report:</strong> GitHub Pages Link</span>
-                            <a href="https://mdshakilkhan841.github.io/710003676-kpi25/" target="_blank">Open Live Site →</a>
-                        </li>
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Candidate Portal</span>
                             <a href="https://github.com/DaffodilFamily/skill-jobs-apps" target="_blank">View Repo →</a>
@@ -1370,11 +1034,8 @@ html_template = f"""<!doctype html>
                     </ul>
 
                     <div class="comment-display-box">
-                        <h5>
-                            <span>ERP Comment (Ready to Paste)</span>
-                            <button class="copy-btn" onclick="copyFromElement('kpi6-comment', this)">Copy</button>
-                        </h5>
-                        <div id="kpi6-comment" class="comment-text-content">• Full Portfolio Technical Documentation: Authored and maintained comprehensive architecture guides, README setup manuals, API integration specifications, and routing references across all mobile projects.
+                        <h5>Executive Summary & Justification</h5>
+                        <div class="comment-text-content">• Full Portfolio Technical Documentation: Authored and maintained comprehensive architecture guides, README setup manuals, API integration specifications, and routing references across all mobile projects.
 • Developer Guidelines & AI Context: Established standardized project context files (AGENTS.md, CLAUDE.md) and modular skill workflows (.agents/skills) across repositories to streamline team onboarding and code quality.
 • Release Logs & Version Control: Maintained structured version tracking, release logs, dependency records (Podfile.lock / build.gradle), and store deployment notes for all published applications.
 • Ownership & Transparent Reporting: Took end-to-end ownership across project repositories, escalating technical dependencies and blockers within <24 hours during daily reporting.</div>
@@ -1391,10 +1052,6 @@ html_template = f"""<!doctype html>
                     </ul>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
                     <ul class="multi-repo-list">
-                        <li class="multi-repo-item">
-                            <span><strong>Live Evaluation Report:</strong> GitHub Pages Link</span>
-                            <a href="https://mdshakilkhan841.github.io/710003676-kpi25/" target="_blank">Open Live Site →</a>
-                        </li>
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> AGENTS.md & Skills</span>
                             <a href="https://github.com/DaffodilFamily/skill-jobs-apps" target="_blank">View Repo →</a>
@@ -1438,11 +1095,8 @@ html_template = f"""<!doctype html>
                     </ul>
 
                     <div class="comment-display-box">
-                        <h5>
-                            <span>ERP Comment (Ready to Paste)</span>
-                            <button class="copy-btn" onclick="copyFromElement('kpi7-comment', this)">Copy</button>
-                        </h5>
-                        <div id="kpi7-comment" class="comment-text-content">• Rapid Stakeholder & QA Resolution: Resolved 100% of reported issues, enhancement requests, and user feedback from QA, product managers, and business leads across all active apps.
+                        <h5>Executive Summary & Justification</h5>
+                        <div class="comment-text-content">• Rapid Stakeholder & QA Resolution: Resolved 100% of reported issues, enhancement requests, and user feedback from QA, product managers, and business leads across all active apps.
 • Urgent Store & Business Turnaround: Promptly resolved Google Play Store billing policy notices in Skill Jobs with certified compliant APK releases within turnaround deadlines.
 • Cross-Organizational Impact: Maintained high reliability for apps serving jobseekers, enterprise recruiters (Skill Jobs Corporate), university students (IOU), and DCL staff.
 • Collaborative Communication: Partnered closely with backend engineers, UI designers, and QA teams to ensure smooth feature delivery and dependable user experiences.</div>
@@ -1458,10 +1112,6 @@ html_template = f"""<!doctype html>
                     </ul>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
                     <ul class="multi-repo-list">
-                        <li class="multi-repo-item">
-                            <span><strong>Live Evaluation Report:</strong> GitHub Pages Link</span>
-                            <a href="https://mdshakilkhan841.github.io/710003676-kpi25/" target="_blank">Open Live Site →</a>
-                        </li>
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Primary Store Product</span>
                             <a href="https://github.com/DaffodilFamily/skill-jobs-apps" target="_blank">View Repo →</a>
@@ -1707,11 +1357,6 @@ html_template = f"""<!doctype html>
 
     </main>
 
-    <!-- Floating Toast -->
-    <div id="toastMsg" class="toast-msg">
-        <span>✓ Copied to clipboard!</span>
-    </div>
-
     <!-- Embedded Commits Script -->
     <script>
         const commits = {commits_json_str};
@@ -1771,37 +1416,6 @@ html_template = f"""<!doctype html>
             }});
         }});
 
-        function copyText(text, btnElement) {{
-            navigator.clipboard.writeText(text).then(() => {{
-                showToast("Copied to clipboard!");
-                if (btnElement) {{
-                    const originalText = btnElement.textContent;
-                    btnElement.classList.add('copied');
-                    btnElement.textContent = '✓ Copied!';
-                    setTimeout(() => {{
-                        btnElement.classList.remove('copied');
-                        btnElement.textContent = originalText;
-                    }}, 2000);
-                }}
-            }});
-        }}
-
-        function copyFromElement(elementId, btnElement) {{
-            const el = document.getElementById(elementId);
-            if (el) {{
-                copyText(el.innerText.trim(), btnElement);
-            }}
-        }}
-
-        function showToast(msg) {{
-            const toast = document.getElementById('toastMsg');
-            toast.querySelector('span').textContent = '✓ ' + msg;
-            toast.classList.add('show');
-            setTimeout(() => {{
-                toast.classList.remove('show');
-            }}, 2200);
-        }}
-
         document.addEventListener('DOMContentLoaded', () => {{
             renderCommits(commits);
         }});
@@ -1816,4 +1430,4 @@ with open("KPI-Report-2025/kpi_2025_shakil.html", "w") as f:
 with open("KPI-Report-2025/index.html", "w") as f:
     f.write(html_template)
 
-print("Updated HTML reports: all achievements capped exactly to target.")
+print("Generated clean, executive evaluation report without ERP copy boxes.")
