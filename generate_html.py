@@ -888,14 +888,14 @@ html_template = f"""<!doctype html>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Weight / Target</div>
-                    <div class="val">14% / 95%</div>
+                    <div class="val">14% / 95</div>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">98% (14.0)</div>
+                    <div class="val" style="color: var(--success);">95 (14.0)</div>
                 </div>
                 <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('98', this)">Copy Ach: 98</button>
+                    <button class="copy-btn" onclick="copyText('95', this)">Copy Ach: 95</button>
                     <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
                     <button class="copy-btn" onclick="copyFromElement('kpi3-comment', this)">Copy Comment</button>
                 </div>
@@ -930,14 +930,14 @@ html_template = f"""<!doctype html>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Weight / Target</div>
-                    <div class="val">16% / 90%</div>
+                    <div class="val">16% / 90</div>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">100% (16.0)</div>
+                    <div class="val" style="color: var(--success);">90 (16.0)</div>
                 </div>
                 <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('100', this)">Copy Ach: 100</button>
+                    <button class="copy-btn" onclick="copyText('90', this)">Copy Ach: 90</button>
                     <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
                     <button class="copy-btn" onclick="copyFromElement('kpi5-comment', this)">Copy Comment</button>
                 </div>
@@ -951,11 +951,11 @@ html_template = f"""<!doctype html>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Weight / Target</div>
-                    <div class="val">8% / 100%</div>
+                    <div class="val">8% / 100</div>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">100% (8.0)</div>
+                    <div class="val" style="color: var(--success);">100 (8.0)</div>
                 </div>
                 <div class="copy-actions-group">
                     <button class="copy-btn" onclick="copyText('100', this)">Copy Ach: 100</button>
@@ -972,14 +972,14 @@ html_template = f"""<!doctype html>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Weight / Target</div>
-                    <div class="val">12% / 90%</div>
+                    <div class="val">12% / 90</div>
                 </div>
                 <div class="kpi-stat-chip">
                     <div class="lbl">Achieved / Score</div>
-                    <div class="val" style="color: var(--success);">100% (12.0)</div>
+                    <div class="val" style="color: var(--success);">90 (12.0)</div>
                 </div>
                 <div class="copy-actions-group">
-                    <button class="copy-btn" onclick="copyText('100', this)">Copy Ach: 100</button>
+                    <button class="copy-btn" onclick="copyText('90', this)">Copy Ach: 90</button>
                     <button class="copy-btn" onclick="copyText('https://mdshakilkhan841.github.io/710003676-kpi25/', this)" title="Copy Live Report URL">Copy URL</button>
                     <button class="copy-btn" onclick="copyFromElement('kpi7-comment', this)">Copy Comment</button>
                 </div>
@@ -1018,8 +1018,8 @@ html_template = f"""<!doctype html>
 
                     <div class="kpi-stat-ribbon">
                         <span class="ribbon-tag">Target: <strong>1 Activity</strong></span>
+                        <span class="ribbon-tag">Achieved: <strong>1 (100%)</strong></span>
                         <span class="ribbon-tag">Weightage: <strong>12%</strong></span>
-                        <span class="ribbon-tag">Status: <strong>Completed</strong></span>
                     </div>
 
                     <h4 class="section-title-sm">Developer Work & Key Results</h4>
@@ -1085,8 +1085,8 @@ html_template = f"""<!doctype html>
 
                     <div class="kpi-stat-ribbon">
                         <span class="ribbon-tag">Target: <strong>2 Tools/Workflows</strong></span>
+                        <span class="ribbon-tag">Achieved: <strong>2 (100%)</strong></span>
                         <span class="ribbon-tag">Weightage: <strong>8%</strong></span>
-                        <span class="ribbon-tag">Status: <strong>Completed</strong></span>
                     </div>
 
                     <h4 class="section-title-sm">Developer Work & Key Results</h4>
@@ -1145,15 +1145,15 @@ html_template = f"""<!doctype html>
                             <h2>Role Execution, Quality & Defect Prevention</h2>
                         </div>
                         <div class="score-pill-large">
-                            <div class="score-num">98%</div>
+                            <div class="score-num">95 / 95</div>
                             <div class="score-sub">Score: 14.0 (100%)</div>
                         </div>
                     </div>
 
                     <div class="kpi-stat-ribbon">
-                        <span class="ribbon-tag">Target: <strong>95% Quality</strong></span>
+                        <span class="ribbon-tag">Target: <strong>95</strong></span>
+                        <span class="ribbon-tag">Achieved: <strong>95 (100%)</strong></span>
                         <span class="ribbon-tag">Weightage: <strong>14%</strong></span>
-                        <span class="ribbon-tag">Status: <strong>Exceeded (98%)</strong></span>
                     </div>
 
                     <h4 class="section-title-sm">Developer Work & Key Results</h4>
@@ -1161,7 +1161,7 @@ html_template = f"""<!doctype html>
                         <li><strong>Proactive Defect Resolution:</strong> Maintained high stability across Skill Jobs, Corporate App, DCL, and IOU by fixing runtime crashes, memory leaks, session timeouts, and UI layout defects.</li>
                         <li><strong>Play Store Compliance Remediation:</strong> Led compliance remediation for Google Play billing policies in Skill Jobs, redesigning subscription flows to prevent app suspension and secure certified store releases.</li>
                         <li><strong>Defensive App Architecture:</strong> Implemented robust offline state handlers, token validation interceptors, graceful error fallbacks, and skeleton loaders across active apps.</li>
-                        <li><strong>Release Verification & QA Support:</strong> Conducted thorough release testing and validation to achieve 98% quality compliance with zero major post-release outages.</li>
+                        <li><strong>Release Verification & QA Support:</strong> Conducted thorough release testing and validation to achieve 95% quality compliance with zero major post-release outages.</li>
                     </ul>
 
                     <div class="comment-display-box">
@@ -1172,7 +1172,7 @@ html_template = f"""<!doctype html>
                         <div id="kpi3-comment" class="comment-text-content">• Proactive Defect Resolution: Maintained high stability across Skill Jobs, Corporate App, DCL, and IOU by fixing runtime crashes, memory leaks, session timeouts, and UI layout defects.
 • Play Store Compliance Remediation: Led compliance remediation for Google Play billing policies in Skill Jobs, redesigning subscription flows to prevent app suspension and secure certified store releases.
 • Defensive App Architecture: Implemented robust offline state handlers, token validation interceptors, graceful error fallbacks, and skeleton loaders across active apps.
-• Release Verification & QA Support: Conducted thorough release testing and validation to achieve 98% quality compliance with zero major post-release outages.</div>
+• Release Verification & QA Support: Conducted thorough release testing and validation to achieve 95% quality compliance with zero major post-release outages.</div>
                     </div>
                 </div>
 
@@ -1219,8 +1219,8 @@ html_template = f"""<!doctype html>
 
                     <div class="kpi-stat-ribbon">
                         <span class="ribbon-tag">Target: <strong>2 Assets</strong></span>
+                        <span class="ribbon-tag">Achieved: <strong>2 (100%)</strong></span>
                         <span class="ribbon-tag">Weightage: <strong>10%</strong></span>
-                        <span class="ribbon-tag">Status: <strong>Completed</strong></span>
                     </div>
 
                     <h4 class="section-title-sm">Developer Work & Key Results</h4>
@@ -1279,15 +1279,15 @@ html_template = f"""<!doctype html>
                             <h2>Delivery & Outcome Achievement</h2>
                         </div>
                         <div class="score-pill-large">
-                            <div class="score-num">100%</div>
+                            <div class="score-num">90 / 90</div>
                             <div class="score-sub">Score: 16.0 (100%)</div>
                         </div>
                     </div>
 
                     <div class="kpi-stat-ribbon">
-                        <span class="ribbon-tag">Target: <strong>90% Delivery</strong></span>
+                        <span class="ribbon-tag">Target: <strong>90</strong></span>
+                        <span class="ribbon-tag">Achieved: <strong>90 (100%)</strong></span>
                         <span class="ribbon-tag">Weightage: <strong>16%</strong></span>
-                        <span class="ribbon-tag">Status: <strong>Completed (100%)</strong></span>
                     </div>
 
                     <h4 class="section-title-sm">Developer Work & Key Results</h4>
@@ -1350,15 +1350,15 @@ html_template = f"""<!doctype html>
                             <h2>Documentation, Reporting & Ownership</h2>
                         </div>
                         <div class="score-pill-large">
-                            <div class="score-num">100%</div>
+                            <div class="score-num">100 / 100</div>
                             <div class="score-sub">Score: 8.0 (100%)</div>
                         </div>
                     </div>
 
                     <div class="kpi-stat-ribbon">
-                        <span class="ribbon-tag">Target: <strong>100% Compliance</strong></span>
+                        <span class="ribbon-tag">Target: <strong>100</strong></span>
+                        <span class="ribbon-tag">Achieved: <strong>100 (100%)</strong></span>
                         <span class="ribbon-tag">Weightage: <strong>8%</strong></span>
-                        <span class="ribbon-tag">Status: <strong>Completed</strong></span>
                     </div>
 
                     <h4 class="section-title-sm">Developer Work & Key Results</h4>
@@ -1418,15 +1418,15 @@ html_template = f"""<!doctype html>
                             <h2>Stakeholder Service, Reliability & Feedback</h2>
                         </div>
                         <div class="score-pill-large">
-                            <div class="score-num">100%</div>
+                            <div class="score-num">90 / 90</div>
                             <div class="score-sub">Score: 12.0 (100%)</div>
                         </div>
                     </div>
 
                     <div class="kpi-stat-ribbon">
-                        <span class="ribbon-tag">Target: <strong>90% Target</strong></span>
+                        <span class="ribbon-tag">Target: <strong>90</strong></span>
+                        <span class="ribbon-tag">Achieved: <strong>90 (100%)</strong></span>
                         <span class="ribbon-tag">Weightage: <strong>12%</strong></span>
-                        <span class="ribbon-tag">Status: <strong>Completed (100%)</strong></span>
                     </div>
 
                     <h4 class="section-title-sm">Developer Work & Key Results</h4>
@@ -1816,4 +1816,4 @@ with open("KPI-Report-2025/kpi_2025_shakil.html", "w") as f:
 with open("KPI-Report-2025/index.html", "w") as f:
     f.write(html_template)
 
-print("Updated HTML reports with single Copy URL button for live site.")
+print("Updated HTML reports: all achievements capped exactly to target.")

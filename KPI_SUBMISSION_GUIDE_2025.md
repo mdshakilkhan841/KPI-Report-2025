@@ -21,7 +21,7 @@
 
 # Direct Copy-Paste ERP Fields (7 KPIs)
 
-Fill out your **Employee Self-services > My KPI (2025-Administration)** form with the fields below:
+Fill out your **Employee Self-services > My KPI (2025-Administration)** form with the fields below (all achievements capped exactly to target):
 
 ---
 
@@ -29,7 +29,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 
 - **Weightage:** 12
 - **Target:** `1`
-- **Achievement:** `1` (100% | Score: 12.0)
+- **Achievement:** `1` (100% Target Met | Score: 12.0)
 - **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
@@ -46,7 +46,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 
 - **Weightage:** 8
 - **Target:** `2`
-- **Achievement:** `2` (100% | Score: 8.0)
+- **Achievement:** `2` (100% Target Met | Score: 8.0)
 - **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
@@ -63,7 +63,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 
 - **Weightage:** 14
 - **Target:** `95`
-- **Achievement:** `98` (100% | Score: 14.0)
+- **Achievement:** `95` (100% Target Met | Score: 14.0)
 - **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
@@ -71,7 +71,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 • Proactive Defect Resolution: Maintained high stability across Skill Jobs, Corporate App, DCL, and IOU by fixing runtime crashes, memory leaks, session timeouts, and UI layout defects.
 • Play Store Compliance Remediation: Led compliance remediation for Google Play billing policies in Skill Jobs, redesigning subscription flows to prevent app suspension and secure certified store releases.
 • Defensive App Architecture: Implemented robust offline state handlers, token validation interceptors, graceful error fallbacks, and skeleton loaders across active apps.
-• Release Verification & QA Support: Conducted thorough release testing and validation to achieve 98% quality compliance with zero major post-release outages.
+• Release Verification & QA Support: Conducted thorough release testing and validation to achieve 95% quality compliance with zero major post-release outages.
 ```
 
 ---
@@ -80,7 +80,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 
 - **Weightage:** 10
 - **Target:** `2`
-- **Achievement:** `2` (100% | Score: 10.0)
+- **Achievement:** `2` (100% Target Met | Score: 10.0)
 - **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
@@ -97,7 +97,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 
 - **Weightage:** 16
 - **Target:** `90`
-- **Achievement:** `100` (100% | Score: 16.0)
+- **Achievement:** `90` (100% Target Met | Score: 16.0)
 - **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
@@ -115,7 +115,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 
 - **Weightage:** 8
 - **Target:** `100`
-- **Achievement:** `100` (100% | Score: 8.0)
+- **Achievement:** `100` (100% Target Met | Score: 8.0)
 - **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
@@ -132,7 +132,7 @@ Fill out your **Employee Self-services > My KPI (2025-Administration)** form wit
 
 - **Weightage:** 12
 - **Target:** `90`
-- **Achievement:** `100` (100% | Score: 12.0)
+- **Achievement:** `90` (100% Target Met | Score: 12.0)
 - **Evidence URL:** `https://mdshakilkhan841.github.io/710003676-kpi25/`
 
 #### Add Comment (Copy & Paste):
