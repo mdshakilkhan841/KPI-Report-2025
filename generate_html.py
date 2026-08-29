@@ -136,17 +136,6 @@ html_template = f"""<!doctype html>
             border: none;
         }}
 
-        .btn-primary {{
-            background: linear-gradient(135deg, #3b82f6, #2563eb);
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
-        }}
-
-        .btn-primary:hover {{
-            background: linear-gradient(135deg, #2563eb, #1d4ed8);
-            transform: translateY(-1px);
-        }}
-
         .btn-glass {{
             background: rgba(255, 255, 255, 0.12);
             backdrop-filter: blur(8px);
@@ -373,7 +362,7 @@ html_template = f"""<!doctype html>
             font-size: 1.05rem;
             font-weight: 700;
             color: var(--ink-primary);
-            margin: 1.35rem 0 0.75rem;
+            margin: 1.35rem 0 0.85rem;
             display: flex;
             align-items: center;
             gap: 0.45rem;
@@ -387,10 +376,10 @@ html_template = f"""<!doctype html>
         .feature-list li {{
             position: relative;
             padding-left: 1.6rem;
-            margin-bottom: 0.85rem;
-            font-size: 0.92rem;
+            margin-bottom: 0.95rem;
+            font-size: 0.93rem;
             color: var(--ink-secondary);
-            line-height: 1.55;
+            line-height: 1.6;
         }}
 
         .feature-list li strong {{
@@ -407,32 +396,6 @@ html_template = f"""<!doctype html>
             font-weight: 900;
         }}
 
-        .comment-display-box {{
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
-            border-radius: var(--radius-md);
-            padding: 1.25rem 1.4rem;
-            margin-top: 1.25rem;
-            font-size: 0.9rem;
-            line-height: 1.65;
-            color: var(--ink-primary);
-        }}
-
-        .comment-display-box h5 {{
-            font-size: 0.78rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--primary-light);
-            margin-bottom: 0.6rem;
-        }}
-
-        .comment-text-content {{
-            white-space: pre-line;
-            font-family: var(--font-sans);
-            color: var(--ink-secondary);
-        }}
-
         .multi-repo-list {{
             list-style: none;
             padding: 0;
@@ -446,7 +409,7 @@ html_template = f"""<!doctype html>
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0.6rem 0.85rem;
+            padding: 0.65rem 0.85rem;
             background: var(--line-light);
             border-radius: var(--radius-sm);
             font-size: 0.84rem;
@@ -713,21 +676,13 @@ html_template = f"""<!doctype html>
                         <span class="ribbon-tag">Weightage: <strong>12%</strong></span>
                     </div>
 
-                    <h4 class="section-title-sm">Developer Work & Key Results</h4>
+                    <h4 class="section-title-sm">Key Engineering Achievements & Deliverables</h4>
                     <ul class="feature-list">
                         <li><strong>CI/CD & Release Automation:</strong> Implemented Fastlane automation across Skill Jobs, Corporate App, and IOU App to streamline Android and iOS build packaging, reducing release turnaround from ~60m to ~12m.</li>
                         <li><strong>Performance & Caching Architecture:</strong> Standardized client-side data fetching and SWR caching in Corporate App, significantly optimizing network load and screen responsiveness.</li>
                         <li><strong>Mobile Layout Standardization:</strong> Built unified SafeArea and status bar architectures across 25+ screens in Skill Jobs and HR Management, eliminating cross-device layout regressions and UI rework.</li>
                         <li><strong>Engineering Workflow Standards:</strong> Established developer guidelines and AI agent workflow rules to accelerate recurring feature development and code verification.</li>
                     </ul>
-
-                    <div class="comment-display-box">
-                        <h5>Executive Summary & Justification</h5>
-                        <div class="comment-text-content">• CI/CD & Release Automation: Implemented Fastlane automation across Skill Jobs, Corporate App, and IOU App to streamline Android and iOS build packaging, reducing release turnaround from ~60m to ~12m.
-• Performance & Caching Architecture: Standardized client-side data fetching and SWR caching in Corporate App, significantly optimizing network load and screen responsiveness.
-• Mobile Layout Standardization: Built unified SafeArea and status bar architectures across 25+ screens in Skill Jobs and HR Management, eliminating cross-device layout regressions and UI rework.
-• Engineering Workflow Standards: Established developer guidelines and AI agent workflow rules to accelerate recurring feature development and code verification.</div>
-                    </div>
                 </div>
 
                 <div class="detail-card">
@@ -737,7 +692,7 @@ html_template = f"""<!doctype html>
                         <li><strong>API Overhead:</strong> -60% redundant network traffic via SWR</li>
                         <li><strong>Layout Quality:</strong> Zero screen clipping on notch devices</li>
                     </ul>
-                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
+                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Primary App & Layout</span>
@@ -777,21 +732,13 @@ html_template = f"""<!doctype html>
                         <span class="ribbon-tag">Weightage: <strong>8%</strong></span>
                     </div>
 
-                    <h4 class="section-title-sm">Developer Work & Key Results</h4>
+                    <h4 class="section-title-sm">Key Engineering Achievements & Deliverables</h4>
                     <ul class="feature-list">
                         <li><strong>Push Notification Ecosystem:</strong> Engineered end-to-end FCM push notification architectures across both Skill Jobs App (background messaging & notification helper) and DCL Odoo App (Expo Notifications + quit-state deep linking).</li>
                         <li><strong>AI-Powered Engineering:</strong> Adopted modern AI coding and agentic workflows (Antigravity IDE, Claude, Copilot) to accelerate prototyping, refactoring, and code verification.</li>
                         <li><strong>Modern Mobile Capabilities:</strong> Integrated real-time WebRTC media communication and Speech-to-Text for Skill Jobs AI Interview, along with RevenueCat in-app subscriptions.</li>
                         <li><strong>Platform Modernization:</strong> Upgraded mobile toolchains to Apple New Architecture, React Native 0.81+, and latest Android SDK standards across IOU and Skill Jobs.</li>
                     </ul>
-
-                    <div class="comment-display-box">
-                        <h5>Executive Summary & Justification</h5>
-                        <div class="comment-text-content">• Push Notification Ecosystem: Engineered end-to-end FCM push notification architectures across both Skill Jobs App (background messaging & notification helper) and DCL Odoo App (Expo Notifications + quit-state deep linking).
-• AI-Powered Engineering: Adopted modern AI coding and agentic workflows (Antigravity IDE, Claude, Copilot) to accelerate prototyping, refactoring, and code verification.
-• Modern Mobile Capabilities: Integrated real-time WebRTC media communication and Speech-to-Text for Skill Jobs AI Interview, along with RevenueCat in-app subscriptions.
-• Platform Modernization: Upgraded mobile toolchains to Apple New Architecture, React Native 0.81+, and latest Android SDK standards across IOU and Skill Jobs.</div>
-                    </div>
                 </div>
 
                 <div class="detail-card">
@@ -801,7 +748,7 @@ html_template = f"""<!doctype html>
                         <li><strong>AI Workflows:</strong> Antigravity, Claude, ChatGPT, Copilot</li>
                         <li><strong>Multimedia:</strong> WebRTC, Speech-to-Text, Video Player</li>
                     </ul>
-                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
+                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> FCM Push & WebRTC</span>
@@ -841,21 +788,13 @@ html_template = f"""<!doctype html>
                         <span class="ribbon-tag">Weightage: <strong>14%</strong></span>
                     </div>
 
-                    <h4 class="section-title-sm">Developer Work & Key Results</h4>
+                    <h4 class="section-title-sm">Key Engineering Achievements & Deliverables</h4>
                     <ul class="feature-list">
                         <li><strong>Proactive Defect Resolution:</strong> Maintained high stability across Skill Jobs, Corporate App, DCL, and IOU by fixing runtime crashes, memory leaks, session timeouts, and UI layout defects.</li>
                         <li><strong>Play Store Compliance Remediation:</strong> Led compliance remediation for Google Play billing policies in Skill Jobs, redesigning subscription flows to prevent app suspension and secure certified store releases.</li>
                         <li><strong>Defensive App Architecture:</strong> Implemented robust offline state handlers, token validation interceptors, graceful error fallbacks, and skeleton loaders across active apps.</li>
                         <li><strong>Release Verification & QA Support:</strong> Conducted thorough release testing and validation to achieve 95% quality compliance with zero major post-release outages.</li>
                     </ul>
-
-                    <div class="comment-display-box">
-                        <h5>Executive Summary & Justification</h5>
-                        <div class="comment-text-content">• Proactive Defect Resolution: Maintained high stability across Skill Jobs, Corporate App, DCL, and IOU by fixing runtime crashes, memory leaks, session timeouts, and UI layout defects.
-• Play Store Compliance Remediation: Led compliance remediation for Google Play billing policies in Skill Jobs, redesigning subscription flows to prevent app suspension and secure certified store releases.
-• Defensive App Architecture: Implemented robust offline state handlers, token validation interceptors, graceful error fallbacks, and skeleton loaders across active apps.
-• Release Verification & QA Support: Conducted thorough release testing and validation to achieve 95% quality compliance with zero major post-release outages.</div>
-                    </div>
                 </div>
 
                 <div class="detail-card">
@@ -865,7 +804,7 @@ html_template = f"""<!doctype html>
                         <li><strong>Policy Actions:</strong> 100% Google Play compliant certified</li>
                         <li><strong>Production Outages:</strong> 0 high-severity crashes</li>
                     </ul>
-                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
+                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Play Store Policy Overhaul</span>
@@ -901,21 +840,13 @@ html_template = f"""<!doctype html>
                         <span class="ribbon-tag">Weightage: <strong>10%</strong></span>
                     </div>
 
-                    <h4 class="section-title-sm">Developer Work & Key Results</h4>
+                    <h4 class="section-title-sm">Key Engineering Achievements & Deliverables</h4>
                     <ul class="feature-list">
                         <li><strong>Reusable UI Component System:</strong> Engineered a centralized suite of form controls, searchable pickers, rich-text editors, and file uploaders across Corporate App to accelerate feature delivery.</li>
                         <li><strong>Reusable Notification & Layout Architecture:</strong> Built modular PushNotificationHelper and GradientStatusBar components in Skill Jobs, and reusable multi-tenant domain switchers in DCL App.</li>
                         <li><strong>Modular Candidate & Management Cards:</strong> Developed reusable candidate cards with action triggers (call, email, status change) and department cards for corporate workflows.</li>
                         <li><strong>Centralized Data & Session Utilities:</strong> Standardized global applicant-fetching logic with SWR caching and modular session validation across mobile products.</li>
                     </ul>
-
-                    <div class="comment-display-box">
-                        <h5>Executive Summary & Justification</h5>
-                        <div class="comment-text-content">• Reusable UI Component System: Engineered a centralized suite of form controls, searchable pickers, rich-text editors, and file uploaders across Corporate App to accelerate feature delivery.
-• Reusable Notification & Layout Architecture: Built modular PushNotificationHelper and GradientStatusBar components in Skill Jobs, and reusable multi-tenant domain switchers in DCL App.
-• Modular Candidate & Management Cards: Developed reusable candidate cards with action triggers (call, email, status change) and department cards for corporate workflows.
-• Centralized Data & Session Utilities: Standardized global applicant-fetching logic with SWR caching and modular session validation across mobile products.</div>
-                    </div>
                 </div>
 
                 <div class="detail-card">
@@ -925,7 +856,7 @@ html_template = f"""<!doctype html>
                         <li><strong>Push & Status:</strong> PushNotificationHelper, GradientStatusBar</li>
                         <li><strong>Domain Engines:</strong> OdooDomainSwitcher, SessionHandler</li>
                     </ul>
-                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
+                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
                             <span><strong>Corporate App:</strong> Form & Candidate Components</span>
@@ -961,7 +892,7 @@ html_template = f"""<!doctype html>
                         <span class="ribbon-tag">Weightage: <strong>16%</strong></span>
                     </div>
 
-                    <h4 class="section-title-sm">Developer Work & Key Results</h4>
+                    <h4 class="section-title-sm">Key Engineering Achievements & Deliverables</h4>
                     <ul class="feature-list">
                         <li><strong>Full Lifecycle Product Delivery:</strong> Delivered and maintained 6 mobile applications covering recruitment, higher education, enterprise ERP, and corporate HR throughout 2025.</li>
                         <li><strong>Skill Jobs Mobile App:</strong> Delivered AI Chat, WebRTC Video Interview, Push Notifications, Resume Builder, dynamic statistics, and regular production store releases.</li>
@@ -969,15 +900,6 @@ html_template = f"""<!doctype html>
                         <li><strong>Enterprise & Education Apps:</strong> Delivered multi-domain ERP mobility for DCL Odoo, course streaming and ticketing upgrades for IOU App, and maintained live production support.</li>
                         <li><strong>Timely Milestone Execution:</strong> Met all product deadlines, deliverable scopes, and release schedules throughout the year.</li>
                     </ul>
-
-                    <div class="comment-display-box">
-                        <h5>Executive Summary & Justification</h5>
-                        <div class="comment-text-content">• Full Lifecycle Product Delivery: Delivered and maintained 6 mobile applications covering recruitment, higher education, enterprise ERP, and corporate HR throughout 2025.
-• Skill Jobs Mobile App: Delivered AI Chat, WebRTC Video Interview, Push Notifications, Resume Builder, dynamic statistics, and regular production store releases.
-• Skill Jobs Corporate App: Delivered end-to-end recruitment ATS including job posting, candidate tracking, exam management, and AI candidate summaries.
-• Enterprise & Education Apps: Delivered multi-domain ERP mobility for DCL Odoo, course streaming and ticketing upgrades for IOU App, and maintained live production support.
-• Timely Milestone Execution: Met all product deadlines, deliverable scopes, and release schedules throughout the year.</div>
-                    </div>
                 </div>
 
                 <div class="detail-card">
@@ -989,7 +911,7 @@ html_template = f"""<!doctype html>
                         <li><strong>DCL Odoo:</strong> Enterprise ERP Mobility Client</li>
                         <li><strong>IOU App:</strong> Higher Ed Learning Portal</li>
                     </ul>
-                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
+                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Candidate Portal</span>
@@ -1025,21 +947,13 @@ html_template = f"""<!doctype html>
                         <span class="ribbon-tag">Weightage: <strong>8%</strong></span>
                     </div>
 
-                    <h4 class="section-title-sm">Developer Work & Key Results</h4>
+                    <h4 class="section-title-sm">Key Engineering Achievements & Deliverables</h4>
                     <ul class="feature-list">
                         <li><strong>Full Portfolio Technical Documentation:</strong> Authored and maintained comprehensive architecture guides, README setup manuals, API integration specifications, and routing references across all mobile projects.</li>
                         <li><strong>Developer Guidelines & AI Context:</strong> Established standardized project context files (AGENTS.md, CLAUDE.md) and modular skill workflows (.agents/skills) across repositories to streamline team onboarding and code quality.</li>
                         <li><strong>Release Logs & Version Control:</strong> Maintained structured version tracking, release logs, dependency records (Podfile.lock / build.gradle), and store deployment notes for all published applications.</li>
                         <li><strong>Ownership & Transparent Reporting:</strong> Took end-to-end ownership across project repositories, escalating technical dependencies and blockers within &lt;24 hours during daily reporting.</li>
                     </ul>
-
-                    <div class="comment-display-box">
-                        <h5>Executive Summary & Justification</h5>
-                        <div class="comment-text-content">• Full Portfolio Technical Documentation: Authored and maintained comprehensive architecture guides, README setup manuals, API integration specifications, and routing references across all mobile projects.
-• Developer Guidelines & AI Context: Established standardized project context files (AGENTS.md, CLAUDE.md) and modular skill workflows (.agents/skills) across repositories to streamline team onboarding and code quality.
-• Release Logs & Version Control: Maintained structured version tracking, release logs, dependency records (Podfile.lock / build.gradle), and store deployment notes for all published applications.
-• Ownership & Transparent Reporting: Took end-to-end ownership across project repositories, escalating technical dependencies and blockers within <24 hours during daily reporting.</div>
-                    </div>
                 </div>
 
                 <div class="detail-card">
@@ -1050,7 +964,7 @@ html_template = f"""<!doctype html>
                         <li><strong>Release Records:</strong> version.json, Podfile.lock</li>
                         <li><strong>Setup Manuals:</strong> READMEs across all repositories</li>
                     </ul>
-                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
+                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> AGENTS.md & Skills</span>
@@ -1086,21 +1000,13 @@ html_template = f"""<!doctype html>
                         <span class="ribbon-tag">Weightage: <strong>12%</strong></span>
                     </div>
 
-                    <h4 class="section-title-sm">Developer Work & Key Results</h4>
+                    <h4 class="section-title-sm">Key Engineering Achievements & Deliverables</h4>
                     <ul class="feature-list">
                         <li><strong>Rapid Stakeholder & QA Resolution:</strong> Resolved 100% of reported issues, enhancement requests, and user feedback from QA, product managers, and business leads across all active apps.</li>
                         <li><strong>Urgent Store & Business Turnaround:</strong> Promptly resolved Google Play Store billing policy notices in Skill Jobs with certified compliant APK releases within turnaround deadlines.</li>
                         <li><strong>Cross-Organizational Impact:</strong> Maintained high reliability for apps serving jobseekers, enterprise recruiters (Skill Jobs Corporate), university students (IOU), and DCL staff.</li>
                         <li><strong>Collaborative Communication:</strong> Partnered closely with backend engineers, UI designers, and QA teams to ensure smooth feature delivery and dependable user experiences.</li>
                     </ul>
-
-                    <div class="comment-display-box">
-                        <h5>Executive Summary & Justification</h5>
-                        <div class="comment-text-content">• Rapid Stakeholder & QA Resolution: Resolved 100% of reported issues, enhancement requests, and user feedback from QA, product managers, and business leads across all active apps.
-• Urgent Store & Business Turnaround: Promptly resolved Google Play Store billing policy notices in Skill Jobs with certified compliant APK releases within turnaround deadlines.
-• Cross-Organizational Impact: Maintained high reliability for apps serving jobseekers, enterprise recruiters (Skill Jobs Corporate), university students (IOU), and DCL staff.
-• Collaborative Communication: Partnered closely with backend engineers, UI designers, and QA teams to ensure smooth feature delivery and dependable user experiences.</div>
-                    </div>
                 </div>
 
                 <div class="detail-card">
@@ -1110,7 +1016,7 @@ html_template = f"""<!doctype html>
                         <li><strong>Turnaround:</strong> &lt;24 hours for critical store updates</li>
                         <li><strong>Audience:</strong> Candidates, recruiters, students & staff</li>
                     </ul>
-                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Evidence & Repositories</h4>
+                    <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
                         <li class="multi-repo-item">
                             <span><strong>Skill Jobs Apps:</strong> Primary Store Product</span>
@@ -1430,4 +1336,4 @@ with open("KPI-Report-2025/kpi_2025_shakil.html", "w") as f:
 with open("KPI-Report-2025/index.html", "w") as f:
     f.write(html_template)
 
-print("Generated clean, executive evaluation report without ERP copy boxes.")
+print("Removed duplicate summary box. KPI layout is now clean and non-redundant.")
