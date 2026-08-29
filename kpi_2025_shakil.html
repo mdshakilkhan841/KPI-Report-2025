@@ -202,7 +202,7 @@
             color: var(--ink-secondary);
         }
 
-        /* Navigation Tabs */
+        /* Non-Scrollable Responsive Tabs */
         .tab-nav-wrapper {
             position: sticky;
             top: 0.75rem;
@@ -212,9 +212,9 @@
 
         .tabs-header {
             display: flex;
-            gap: 0.35rem;
-            overflow-x: auto;
-            padding: 0.45rem;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            padding: 0.5rem;
             background: #ffffff;
             border: 1px solid var(--line);
             border-radius: var(--radius-lg);
@@ -222,16 +222,19 @@
         }
 
         .tab-btn {
-            padding: 0.65rem 1.1rem;
-            font-size: 0.86rem;
+            flex: 1 1 calc(11.11% - 0.4rem);
+            min-width: 125px;
+            text-align: center;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.84rem;
             font-weight: 600;
             border-radius: var(--radius-md);
             border: none;
             background: transparent;
             color: var(--ink-secondary);
             cursor: pointer;
-            white-space: nowrap;
             transition: all 0.15s ease;
+            white-space: nowrap;
         }
 
         .tab-btn:hover {
@@ -576,6 +579,11 @@
 
         @media (max-width: 1024px) {
             .kpi-detail-layout { grid-template-columns: 1fr; }
+            .tab-btn { flex: 1 1 calc(33.33% - 0.4rem); min-width: 110px; }
+        }
+
+        @media (max-width: 640px) {
+            .tab-btn { flex: 1 1 calc(50% - 0.4rem); }
         }
     </style>
 </head>
@@ -632,18 +640,18 @@
             </div>
         </section>
 
-        <!-- Sticky Tabs Navigation -->
+        <!-- Responsive Non-Scrollable Tabs Navigation -->
         <div class="tab-nav-wrapper">
             <nav class="tabs-header">
-                <button class="tab-btn active" data-tab="tab-kpi1">1. Operational Efficiency</button>
-                <button class="tab-btn" data-tab="tab-kpi2">2. Tool Adoption</button>
-                <button class="tab-btn" data-tab="tab-kpi3">3. Quality & Defect Prevention</button>
-                <button class="tab-btn" data-tab="tab-kpi4">4. Reusable Improvements</button>
-                <button class="tab-btn" data-tab="tab-kpi5">5. Delivery & Outcomes</button>
-                <button class="tab-btn" data-tab="tab-kpi6">6. Documentation & Ownership</button>
-                <button class="tab-btn" data-tab="tab-kpi7">7. Stakeholder Service</button>
-                <button class="tab-btn" data-tab="tab-portfolio">📱 Mobile Portfolio (6)</button>
-                <button class="tab-btn" data-tab="tab-audit">🔍 Git Audit Log (677)</button>
+                <button class="tab-btn active" data-tab="tab-kpi1">1. Efficiency</button>
+                <button class="tab-btn" data-tab="tab-kpi2">2. Tools & AI</button>
+                <button class="tab-btn" data-tab="tab-kpi3">3. Quality</button>
+                <button class="tab-btn" data-tab="tab-kpi4">4. Reusability</button>
+                <button class="tab-btn" data-tab="tab-kpi5">5. Delivery</button>
+                <button class="tab-btn" data-tab="tab-kpi6">6. Documentation</button>
+                <button class="tab-btn" data-tab="tab-kpi7">7. Stakeholder</button>
+                <button class="tab-btn" data-tab="tab-portfolio">📱 Portfolio (6)</button>
+                <button class="tab-btn" data-tab="tab-audit">🔍 Commit Log (677)</button>
             </nav>
         </div>
 
