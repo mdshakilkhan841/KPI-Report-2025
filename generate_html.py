@@ -210,7 +210,7 @@ html_template = f"""<!doctype html>
             color: var(--ink-secondary);
         }}
 
-        /* Non-Scrollable Responsive Tabs */
+        /* Responsive Non-Scrollable Tabs */
         .tab-nav-wrapper {{
             position: sticky;
             top: 0.75rem;
@@ -231,7 +231,7 @@ html_template = f"""<!doctype html>
 
         .tab-btn {{
             flex: 1 1 calc(11.11% - 0.4rem);
-            min-width: 125px;
+            min-width: 120px;
             text-align: center;
             padding: 0.65rem 0.75rem;
             font-size: 0.84rem;
@@ -428,7 +428,7 @@ html_template = f"""<!doctype html>
             text-decoration: underline;
         }}
 
-        /* Projects Portfolio */
+        /* Projects Grid */
         .projects-grid {{
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
@@ -658,7 +658,7 @@ html_template = f"""<!doctype html>
                 <button class="tab-btn" data-tab="tab-kpi5">5. Delivery</button>
                 <button class="tab-btn" data-tab="tab-kpi6">6. Documentation</button>
                 <button class="tab-btn" data-tab="tab-kpi7">7. Stakeholder</button>
-                <button class="tab-btn" data-tab="tab-portfolio">📱 Portfolio (6)</button>
+                <button class="tab-btn" data-tab="tab-portfolio">Projects</button>
                 <button class="tab-btn" data-tab="tab-audit">🔍 Commit Log (677)</button>
             </nav>
         </div>
@@ -915,9 +915,9 @@ html_template = f"""<!doctype html>
                     <ul class="feature-list">
                         <li><strong>Skill Jobs:</strong> Candidate Job Platform (Android/iOS)</li>
                         <li><strong>Corporate App:</strong> Employer Recruiter ATS Portal</li>
-                        <li><strong>HR Management:</strong> Employee Self-Service Mobile Client</li>
-                        <li><strong>DCL Odoo:</strong> Enterprise ERP Mobility Client</li>
                         <li><strong>IOU App:</strong> Higher Ed Learning Portal</li>
+                        <li><strong>DCL Odoo:</strong> Enterprise ERP Mobility Client</li>
+                        <li><strong>HR Management:</strong> Employee Self-Service Mobile Client</li>
                     </ul>
                     <h4 class="section-title-sm" style="margin-top: 1.5rem;">Verified Project Repositories</h4>
                     <ul class="multi-repo-list">
@@ -1039,13 +1039,13 @@ html_template = f"""<!doctype html>
             </div>
         </div>
 
-        <!-- =================== TAB 8: PROJECT PORTFOLIO =================== -->
+        <!-- =================== TAB 8: PROJECTS (REORDERED) =================== -->
         <div id="tab-portfolio" class="tab-pane">
             <h2 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 800; margin-bottom: 1.25rem;">
-                Mobile Application Portfolio (2025)
+                Mobile Application Projects (2025)
             </h2>
             <div class="projects-grid">
-                <!-- Project 1 -->
+                <!-- Project 1: Skill Jobs Mobile App -->
                 <div class="project-card">
                     <div>
                         <div class="project-card-head">
@@ -1077,7 +1077,7 @@ html_template = f"""<!doctype html>
                     </div>
                 </div>
 
-                <!-- Project 2 -->
+                <!-- Project 2: Skill Jobs Corporate App -->
                 <div class="project-card">
                     <div>
                         <div class="project-card-head">
@@ -1106,63 +1106,7 @@ html_template = f"""<!doctype html>
                     </div>
                 </div>
 
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <div>
-                        <div class="project-card-head">
-                            <h3 class="project-title">HR Management App</h3>
-                            <span class="project-commits-badge">136 Commits</span>
-                        </div>
-                        <p style="color: var(--ink-secondary); font-size: 0.88rem;">
-                            Enterprise HR self-service application for Daffodil Group employees.
-                        </p>
-                        <div class="project-tech-tags">
-                            <span class="tech-tag">Expo</span>
-                            <span class="tech-tag">React Native</span>
-                            <span class="tech-tag">QR Code</span>
-                            <span class="tech-tag">SafeAreaView</span>
-                        </div>
-                        <ul class="feature-list" style="font-size: 0.85rem;">
-                            <li>Punch log visualizer with date range filtering</li>
-                            <li>Time tracking & manual attendance request workflows</li>
-                            <li>Manual leave application cards and QR profile display</li>
-                            <li>~30% delivered prior to administrative management pause</li>
-                        </ul>
-                    </div>
-                    <div style="margin-top: 1rem; border-top: 1px solid var(--line-light); padding-top: 0.75rem;">
-                        <span style="color: var(--ink-muted); font-size: 0.82rem;">Status: Paused by Management Decision</span>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card">
-                    <div>
-                        <div class="project-card-head">
-                            <h3 class="project-title">DCL Odoo Mobile App</h3>
-                            <span class="project-commits-badge">55 Commits</span>
-                        </div>
-                        <p style="color: var(--ink-secondary); font-size: 0.88rem;">
-                            Enterprise ERP mobility client for Daffodil Computers Ltd operations.
-                        </p>
-                        <div class="project-tech-tags">
-                            <span class="tech-tag">Expo Notifications</span>
-                            <span class="tech-tag">Firebase FCM</span>
-                            <span class="tech-tag">Multi-Tenant</span>
-                            <span class="tech-tag">Odoo ERP</span>
-                        </div>
-                        <ul class="feature-list" style="font-size: 0.85rem;">
-                            <li>Multi-session Odoo domain switcher</li>
-                            <li>FCM push notification pipeline with background routing</li>
-                            <li>Quit-state deep link handling and session verification</li>
-                            <li>Android and iOS production bundles</li>
-                        </ul>
-                    </div>
-                    <div style="margin-top: 1rem; border-top: 1px solid var(--line-light); padding-top: 0.75rem;">
-                        <a href="https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application" target="_blank" style="color: var(--primary-light); font-weight: 600; font-size: 0.85rem;">GitHub Repository →</a>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
+                <!-- Project 3: IOU Mobile App (Moved to 3rd) -->
                 <div class="project-card">
                     <div>
                         <div class="project-card-head">
@@ -1190,7 +1134,35 @@ html_template = f"""<!doctype html>
                     </div>
                 </div>
 
-                <!-- Project 6 -->
+                <!-- Project 4: DCL Odoo Mobile App -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-card-head">
+                            <h3 class="project-title">DCL Odoo Mobile App</h3>
+                            <span class="project-commits-badge">55 Commits</span>
+                        </div>
+                        <p style="color: var(--ink-secondary); font-size: 0.88rem;">
+                            Enterprise ERP mobility client for Daffodil Computers Ltd operations.
+                        </p>
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">Expo Notifications</span>
+                            <span class="tech-tag">Firebase FCM</span>
+                            <span class="tech-tag">Multi-Tenant</span>
+                            <span class="tech-tag">Odoo ERP</span>
+                        </div>
+                        <ul class="feature-list" style="font-size: 0.85rem;">
+                            <li>Multi-session Odoo domain switcher</li>
+                            <li>FCM push notification pipeline with background routing</li>
+                            <li>Quit-state deep link handling and session verification</li>
+                            <li>Android and iOS production bundles</li>
+                        </ul>
+                    </div>
+                    <div style="margin-top: 1rem; border-top: 1px solid var(--line-light); padding-top: 0.75rem;">
+                        <a href="https://github.com/mdshakilkhan841/DCL-Oddo-Mobile-Application" target="_blank" style="color: var(--primary-light); font-weight: 600; font-size: 0.85rem;">GitHub Repository →</a>
+                    </div>
+                </div>
+
+                <!-- Project 5: CPCN Mobile App -->
                 <div class="project-card">
                     <div>
                         <div class="project-card-head">
@@ -1212,6 +1184,34 @@ html_template = f"""<!doctype html>
                     </div>
                     <div style="margin-top: 1rem; border-top: 1px solid var(--line-light); padding-top: 0.75rem;">
                         <a href="https://github.com/iou-diu/cpcn_app" target="_blank" style="color: var(--primary-light); font-weight: 600; font-size: 0.85rem;">GitHub Repository →</a>
+                    </div>
+                </div>
+
+                <!-- Project 6: HR Management App (Moved to Last) -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-card-head">
+                            <h3 class="project-title">HR Management App</h3>
+                            <span class="project-commits-badge">136 Commits</span>
+                        </div>
+                        <p style="color: var(--ink-secondary); font-size: 0.88rem;">
+                            Enterprise HR self-service application for Daffodil Group employees.
+                        </p>
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">Expo</span>
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">QR Code</span>
+                            <span class="tech-tag">SafeAreaView</span>
+                        </div>
+                        <ul class="feature-list" style="font-size: 0.85rem;">
+                            <li>Punch log visualizer with date range filtering</li>
+                            <li>Time tracking & manual attendance request workflows</li>
+                            <li>Manual leave application cards and QR profile display</li>
+                            <li>~30% delivered prior to administrative management pause</li>
+                        </ul>
+                    </div>
+                    <div style="margin-top: 1rem; border-top: 1px solid var(--line-light); padding-top: 0.75rem;">
+                        <span style="color: var(--ink-muted); font-size: 0.82rem;">Status: Paused by Management Decision</span>
                     </div>
                 </div>
             </div>
@@ -1237,9 +1237,9 @@ html_template = f"""<!doctype html>
                     <option value="">All Projects (677)</option>
                     <option value="skill-jobs-apps">Skill Jobs Apps (318)</option>
                     <option value="corporate-apps">Corporate Apps (144)</option>
-                    <option value="hr-management">HR Management (136)</option>
-                    <option value="dcl">DCL Odoo (55)</option>
                     <option value="iou_apps">IOU Apps (24)</option>
+                    <option value="dcl">DCL Odoo (55)</option>
+                    <option value="hr-management">HR Management (136)</option>
                 </select>
                 <select id="typeFilter" class="filter-select" onchange="filterCommits()">
                     <option value="">All Types</option>
@@ -1344,4 +1344,4 @@ with open("KPI-Report-2025/kpi_2025_shakil.html", "w") as f:
 with open("KPI-Report-2025/index.html", "w") as f:
     f.write(html_template)
 
-print("Updated tabs: non-scrollable, responsive wrapping tabs layout.")
+print("Renamed tab to Projects, moved IOU to 3rd and HR Management to last.")
